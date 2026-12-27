@@ -1,0 +1,619 @@
+{
+  "Lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Ich spiele Fußball",
+      "vocabulary": [
+        { "spanish": "jugar", "german": "spielen" },
+        { "spanish": "el fútbol", "german": "der Fußball" },
+        { "spanish": "el balón", "german": "der Ball" },
+        { "spanish": "correr", "german": "laufen" },
+        { "spanish": "rápido", "german": "schnell" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo juego al fútbol.",
+          "options": [
+            "Ich spiele Fußball.",
+            "Du spielst Fußball.",
+            "Er spielt Fußball."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El balón es redondo.",
+          "options": [
+            "Der Ball ist schnell.",
+            "Der Ball ist rund.",
+            "Der Spieler ist rund."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo corro rápido.",
+          "options": [
+            "Ich laufe schnell.",
+            "Du läufst schnell.",
+            "Wir laufen schnell."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El jugador corre rápido.",
+          "options": [
+            "Der Spieler spielt schnell.",
+            "Der Spieler läuft schnell.",
+            "Die Mannschaft läuft schnell."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El fútbol es un deporte.",
+          "options": [
+            "Fußball ist ein Ball.",
+            "Fußball ist ein Spieler.",
+            "Fußball ist ein Sport."
+          ],
+          "correctOption": 2,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich spiele Fußball.",
+          "options": [
+            "Yo juego al fútbol.",
+            "Tú juegas al fútbol.",
+            "Él juega al fútbol."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Wir spielen Fußball.",
+          "options": [
+            "Yo juego al fútbol.",
+            "Nosotros jugamos al fútbol.",
+            "Ellos juegan al fútbol."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Ball ist rund.",
+          "options": [
+            "El balón es rápido.",
+            "El jugador es redondo.",
+            "El balón es redondo."
+          ],
+          "correctOption": 2,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Du läufst schnell.",
+          "options": [
+            "Tú corres rápido.",
+            "Yo corro rápido.",
+            "Él corre rápido."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Fußball ist ein Sport.",
+          "options": [
+            "El fútbol es un balón.",
+            "El fútbol es un deporte.",
+            "El fútbol es un jugador."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Das Team und das Tor",
+      "vocabulary": [
+        { "spanish": "el equipo", "german": "die Mannschaft" },
+        { "spanish": "el gol", "german": "das Tor" },
+        { "spanish": "marcar", "german": "schießen" },
+        { "spanish": "el portero", "german": "der Torwart" },
+        { "spanish": "ganar", "german": "gewinnen" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "El equipo juega bien.",
+          "options": [
+            "Die Mannschaft spielt gut.",
+            "Die Mannschaft läuft schnell.",
+            "Der Spieler spielt gut."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El jugador marca un gol.",
+          "options": [
+            "Der Spieler gewinnt das Spiel.",
+            "Der Spieler schießt ein Tor.",
+            "Der Torwart schießt ein Tor."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El portero atrapa el balón.",
+          "options": [
+            "Der Torwart fängt den Ball.",
+            "Der Spieler fängt den Ball.",
+            "Der Torwart schießt den Ball."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Nosotros ganamos el partido.",
+          "options": [
+            "Wir spielen das Spiel.",
+            "Wir laufen schnell.",
+            "Wir gewinnen das Spiel."
+          ],
+          "correctOption": 2,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El fútbol es rápido y el balón es redondo.",
+          "options": [
+            "Fußball ist schnell und der Ball ist rund.",
+            "Fußball ist rund und der Ball ist schnell.",
+            "Fußball ist ein Sport und der Ball ist schnell."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Die Mannschaft spielt gut.",
+          "options": [
+            "El equipo juega bien.",
+            "El jugador juega bien.",
+            "El portero juega bien."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Spieler schießt ein Tor.",
+          "options": [
+            "El portero marca un gol.",
+            "El jugador marca un gol.",
+            "El equipo marca un gol."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Torwart fängt den Ball.",
+          "options": [
+            "El portero corre rápido.",
+            "El jugador atrapa el balón.",
+            "El portero atrapa el balón."
+          ],
+          "correctOption": 2,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Wir gewinnen das Spiel.",
+          "options": [
+            "Nosotros ganamos el partido.",
+            "Nosotros jugamos el partido.",
+            "Ellos ganan el partido."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Ball ist rund und schnell.",
+          "options": [
+            "El balón es redondo y rápido.",
+            "El balón es rápido y el jugador es redondo.",
+            "El fútbol es redondo y rápido."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Das Spielfeld",
+      "vocabulary": [
+        { "spanish": "el campo", "german": "der Platz" },
+        { "spanish": "el partido", "german": "das Spiel" },
+        { "spanish": "el árbitro", "german": "der Schiedsrichter" },
+        { "spanish": "ver", "german": "sehen" },
+        { "spanish": "interesante", "german": "interessant" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo juego en el campo.",
+          "options": [
+            "Ich spiele auf dem Platz.",
+            "Ich laufe auf dem Platz.",
+            "Du spielst auf dem Platz."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El árbitro ve el partido.",
+          "options": [
+            "Der Schiedsrichter spielt das Spiel.",
+            "Der Schiedsrichter sieht das Spiel.",
+            "Der Torwart sieht das Spiel."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El partido es interesante.",
+          "options": [
+            "Das Spiel ist schnell.",
+            "Das Spiel ist interessant.",
+            "Der Platz ist interessant."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El equipo corre en el campo.",
+          "options": [
+            "Die Mannschaft läuft auf dem Platz.",
+            "Die Mannschaft spielt auf dem Platz.",
+            "Der Spieler läuft auf dem Platz."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo veo el partido y el árbitro ve el partido.",
+          "options": [
+            "Ich sehe das Spiel und der Schiedsrichter sieht das Spiel.",
+            "Ich spiele das Spiel und der Schiedsrichter sieht das Spiel.",
+            "Ich sehe den Platz und der Schiedsrichter sieht das Spiel."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich spiele auf dem Platz.",
+          "options": [
+            "Yo juego en el campo.",
+            "Yo corro en el campo.",
+            "Tú juegas en el campo."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Schiedsrichter sieht das Spiel.",
+          "options": [
+            "El portero ve el partido.",
+            "El árbitro ve el partido.",
+            "El árbitro juega el partido."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Das Spiel ist interessant.",
+          "options": [
+            "El campo es interesante.",
+            "El partido es rápido.",
+            "El partido es interesante."
+          ],
+          "correctOption": 2,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Die Mannschaft läuft auf dem Platz.",
+          "options": [
+            "El equipo corre en el campo.",
+            "El equipo juega en el campo.",
+            "El jugador corre en el campo."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich sehe das Spiel.",
+          "options": [
+            "Yo juego el partido.",
+            "Yo veo el partido.",
+            "Yo veo el campo."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Schnell und gut",
+      "vocabulary": [
+        { "spanish": "bien", "german": "gut" },
+        { "spanish": "el jugador", "german": "der Spieler" },
+        { "spanish": "ellos", "german": "sie" },
+        { "spanish": "nosotros", "german": "wir" },
+        { "spanish": "un deporte", "german": "ein Sport" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "El jugador juega bien.",
+          "options": [
+            "Der Spieler spielt gut.",
+            "Der Spieler läuft schnell.",
+            "Die Mannschaft spielt gut."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Ellos juegan al fútbol.",
+          "options": [
+            "Wir spielen Fußball.",
+            "Sie spielen Fußball.",
+            "Sie laufen schnell."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Nosotros corremos rápido.",
+          "options": [
+            "Wir laufen schnell.",
+            "Sie laufen schnell.",
+            "Wir spielen schnell."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El fútbol es un deporte interesante.",
+          "options": [
+            "Fußball ist ein schneller Sport.",
+            "Fußball ist ein interessanter Sport.",
+            "Der Ball ist ein interessanter Sport."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El portero juega bien y el jugador corre rápido.",
+          "options": [
+            "Der Torwart spielt gut und der Spieler läuft schnell.",
+            "Der Torwart läuft schnell und der Spieler spielt gut.",
+            "Der Schiedsrichter spielt gut und der Spieler läuft schnell."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Spieler spielt gut.",
+          "options": [
+            "El jugador corre bien.",
+            "El jugador juega bien.",
+            "El equipo juega bien."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Sie spielen Fußball.",
+          "options": [
+            "Nosotros jugamos al fútbol.",
+            "Ellos juegan al fútbol.",
+            "Ellos corren rápido."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Wir laufen schnell.",
+          "options": [
+            "Nosotros corremos rápido.",
+            "Ellos corren rápido.",
+            "Nosotros jugamos rápido."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Fußball ist ein interessanter Sport.",
+          "options": [
+            "El fútbol es un deporte rápido.",
+            "El balón es un deporte interesante.",
+            "El fútbol es un deporte interesante."
+          ],
+          "correctOption": 2,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Torwart spielt gut.",
+          "options": [
+            "El portero juega bien.",
+            "El jugador juega bien.",
+            "El portero corre bien."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Das große Spiel",
+      "vocabulary": [
+        { "spanish": "el estadio", "german": "das Stadion" },
+        { "spanish": "la pelota", "german": "der Ball" },
+        { "spanish": "tirar", "german": "werfen" },
+        { "spanish": "el tiempo", "german": "die Zeit" },
+        { "spanish": "contento", "german": "zufrieden" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "El equipo juega en el estadio.",
+          "options": [
+            "Die Mannschaft spielt im Stadion.",
+            "Die Mannschaft läuft im Stadion.",
+            "Der Spieler spielt im Stadion."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El jugador tira la pelota.",
+          "options": [
+            "Der Spieler fängt den Ball.",
+            "Der Spieler wirft den Ball.",
+            "Der Torwart wirft den Ball."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El partido es largo y el tiempo es rápido.",
+          "options": [
+            "Das Spiel ist lang und die Zeit ist schnell.",
+            "Das Spiel ist schnell und die Zeit ist lang.",
+            "Der Platz ist lang und die Zeit ist schnell."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Nosotros ganamos y estamos contentos.",
+          "options": [
+            "Wir gewinnen und sind zufrieden.",
+            "Wir spielen und sind zufrieden.",
+            "Sie gewinnen und sind zufrieden."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El portero atrapa la pelota y el árbitro ve el partido.",
+          "options": [
+            "Der Torwart fängt den Ball und der Schiedsrichter sieht das Spiel.",
+            "Der Spieler fängt den Ball und der Schiedsrichter sieht das Spiel.",
+            "Der Torwart wirft den Ball und der Schiedsrichter sieht das Spiel."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Die Mannschaft spielt im Stadion.",
+          "options": [
+            "El equipo corre en el estadio.",
+            "El equipo juega en el estadio.",
+            "El jugador juega en el estadio."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Spieler wirft den Ball.",
+          "options": [
+            "El jugador atrapa la pelota.",
+            "El portero tira la pelota.",
+            "El jugador tira la pelota."
+          ],
+          "correctOption": 2,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Wir gewinnen und sind zufrieden.",
+          "options": [
+            "Nosotros jugamos y estamos contentos.",
+            "Nosotros ganamos y estamos contentos.",
+            "Ellos ganan y están contentos."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Torwart fängt den Ball.",
+          "options": [
+            "El portero tira la pelota.",
+            "El portero atrapa la pelota.",
+            "El jugador atrapa la pelota."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Das Spiel ist interessant und die Zeit ist schnell.",
+          "options": [
+            "El partido es interesante y el tiempo es rápido.",
+            "El partido es rápido y el tiempo es interesante.",
+            "El campo es interesante y el tiempo es rápido."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "Lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Das Buch",
+      "vocabulary": [
+        { "spanish": "el libro", "german": "das Buch" },
+        { "spanish": "leer", "german": "lesen" },
+        { "spanish": "la página", "german": "die Seite" },
+        { "spanish": "el papel", "german": "das Papier" },
+        { "spanish": "interesante", "german": "interessant" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo leo un libro.",
+          "options": [
+            "Ich lese ein Buch.",
+            "Du liest ein Buch.",
+            "Ich schreibe ein Buch."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El libro es interesante.",
+          "options": [
+            "Das Buch ist lang.",
+            "Das Buch ist interessant.",
+            "Die Seite ist interessant."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "La página es blanca.",
+          "options": [
+            "Die Seite ist weiß.",
+            "Das Papier ist weiß.",
+            "Die Seite ist lang."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Nosotros leemos un libro.",
+          "options": [
+            "Wir lesen ein Buch.",
+            "Sie lesen ein Buch.",
+            "Wir schreiben ein Buch."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El papel es para el libro.",
+          "options": [
+            "Das Papier ist für das Buch.",
+            "Das Buch ist für das Papier.",
+            "Die Seite ist für das Buch."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich lese ein Buch.",
+          "options": [
+            "Yo leo un libro.",
+            "Tú lees un libro.",
+            "Yo escribo un libro."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Das Buch ist interessant.",
+          "options": [
+            "El libro es largo.",
+            "El libro es interesante.",
+            "La página es interesante."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Die Seite ist weiß.",
+          "options": [
+            "El papel es blanco.",
+            "La página es blanca.",
+            "La página es larga."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Schreiben",
+      "vocabulary": [
+        { "spanish": "escribir", "german": "schreiben" },
+        { "spanish": "el lápiz", "german": "der Bleistift" },
+        { "spanish": "la palabra", "german": "das Wort" },
+        { "spanish": "la carta", "german": "der Brief" },
+        { "spanish": "bien", "german": "gut" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo escribo una carta.",
+          "options": [
+            "Ich schreibe einen Brief.",
+            "Ich lese einen Brief.",
+            "Du schreibst einen Brief."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Tú escribes con el lápiz.",
+          "options": [
+            "Du schreibst mit dem Bleistift.",
+            "Ich schreibe mit dem Bleistift.",
+            "Du liest mit dem Bleistift."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "La palabra es larga.",
+          "options": [
+            "Das Wort ist lang.",
+            "Der Brief ist lang.",
+            "Das Wort ist gut."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Nosotros escribimos bien.",
+          "options": [
+            "Wir schreiben gut.",
+            "Wir lesen gut.",
+            "Sie schreiben gut."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El lápiz es para escribir.",
+          "options": [
+            "Der Bleistift ist zum Schreiben.",
+            "Der Bleistift ist zum Lesen.",
+            "Das Papier ist zum Schreiben."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich schreibe einen Brief.",
+          "options": [
+            "Yo leo una carta.",
+            "Yo escribo una carta.",
+            "Tú escribes una carta."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Du schreibst mit dem Bleistift.",
+          "options": [
+            "Yo escribo con el lápiz.",
+            "Tú escribes con el lápiz.",
+            "Tú lees con el lápiz."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Das Wort ist lang.",
+          "options": [
+            "La palabra es larga.",
+            "La carta es larga.",
+            "La palabra es buena."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Wir schreiben gut.",
+          "options": [
+            "Nosotros leemos bien.",
+            "Nosotros escribimos bien.",
+            "Ellos escriben bien."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Die Kunst",
+      "vocabulary": [
+        { "spanish": "el arte", "german": "die Kunst" },
+        { "spanish": "el cuadro", "german": "das Gemälde" },
+        { "spanish": "pintar", "german": "malen" },
+        { "spanish": "el color", "german": "die Farbe" },
+        { "spanish": "bonito", "german": "schön" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo pinto un cuadro.",
+          "options": [
+            "Ich male ein Gemälde.",
+            "Ich lese ein Gemälde.",
+            "Du malst ein Gemälde."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El cuadro es bonito.",
+          "options": [
+            "Das Gemälde ist groß.",
+            "Das Gemälde ist schön.",
+            "Die Farbe ist schön."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El color es rojo.",
+          "options": [
+            "Die Farbe ist rot.",
+            "Das Gemälde ist rot.",
+            "Die Farbe ist schön."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Nosotros pintamos con muchos colores.",
+          "options": [
+            "Wir malen mit vielen Farben.",
+            "Wir schreiben mit vielen Farben.",
+            "Sie malen mit vielen Farben."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El arte es interesante y el cuadro es bonito.",
+          "options": [
+            "Die Kunst ist interessant und das Gemälde ist schön.",
+            "Die Kunst ist schön und das Gemälde ist interessant.",
+            "Die Farbe ist interessant und das Gemälde ist schön."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El libro tiene un cuadro bonito.",
+          "options": [
+            "Das Buch hat ein schönes Gemälde.",
+            "Das Buch hat eine schöne Farbe.",
+            "Das Papier hat ein schönes Gemälde."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich male ein Gemälde.",
+          "options": [
+            "Yo leo un cuadro.",
+            "Yo pinto un cuadro.",
+            "Tú pintas un cuadro."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Das Gemälde ist schön.",
+          "options": [
+            "El cuadro es grande.",
+            "El cuadro es bonito.",
+            "El color es bonito."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Die Farbe ist rot.",
+          "options": [
+            "El cuadro es rojo.",
+            "El color es rojo.",
+            "El color es bonito."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Wir malen mit vielen Farben.",
+          "options": [
+            "Nosotros escribimos con muchos colores.",
+            "Nosotros pintamos con muchos colores.",
+            "Ellos pintan con muchos colores."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Buch und Kunst",
+      "vocabulary": [
+        { "spanish": "la historia", "german": "die Geschichte" },
+        { "spanish": "el dibujo", "german": "die Zeichnung" },
+        { "spanish": "la biblioteca", "german": "die Bibliothek" },
+        { "spanish": "mirar", "german": "anschauen" },
+        { "spanish": "nuevo", "german": "neu" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo leo una historia nueva.",
+          "options": [
+            "Ich lese eine neue Geschichte.",
+            "Ich schreibe eine neue Geschichte.",
+            "Du liest eine neue Geschichte."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El dibujo es bonito.",
+          "options": [
+            "Die Zeichnung ist groß.",
+            "Die Zeichnung ist schön.",
+            "Das Gemälde ist schön."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Nosotros miramos el cuadro en la biblioteca.",
+          "options": [
+            "Wir schauen das Gemälde in der Bibliothek an.",
+            "Wir malen das Gemälde in der Bibliothek.",
+            "Sie schauen das Gemälde in der Bibliothek an."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El libro nuevo tiene dibujos bonitos.",
+          "options": [
+            "Das neue Buch hat schöne Zeichnungen.",
+            "Das neue Buch hat schöne Farben.",
+            "Das Papier hat schöne Zeichnungen."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo escribo una historia y pinto un dibujo.",
+          "options": [
+            "Ich schreibe eine Geschichte und male eine Zeichnung.",
+            "Ich lese eine Geschichte und male eine Zeichnung.",
+            "Ich schreibe eine Geschichte und lese eine Zeichnung."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich lese eine neue Geschichte.",
+          "options": [
+            "Yo escribo una historia nueva.",
+            "Yo leo una historia nueva.",
+            "Tú lees una historia nueva."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Die Zeichnung ist schön.",
+          "options": [
+            "El dibujo es grande.",
+            "El dibujo es bonito.",
+            "El cuadro es bonito."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Wir schauen das Gemälde in der Bibliothek an.",
+          "options": [
+            "Nosotros pintamos el cuadro en la biblioteca.",
+            "Nosotros miramos el cuadro en la biblioteca.",
+            "Ellos miran el cuadro en la biblioteca."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Das neue Buch hat schöne Zeichnungen.",
+          "options": [
+            "El libro nuevo tiene dibujos bonitos.",
+            "El libro nuevo tiene colores bonitos.",
+            "El papel nuevo tiene dibujos bonitos."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich schreibe eine Geschichte und male eine Zeichnung.",
+          "options": [
+            "Yo leo una historia y pinto un dibujo.",
+            "Yo escribo una historia y pinto un dibujo.",
+            "Yo escribo una historia y leo un dibujo."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Im Atelier",
+      "vocabulary": [
+        { "spanish": "el pincel", "german": "der Pinsel" },
+        { "spanish": "la mesa", "german": "der Tisch" },
+        { "spanish": "grande", "german": "groß" },
+        { "spanish": "pequeño", "german": "klein" },
+        { "spanish": "terminar", "german": "beenden" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "spanish": "El pincel es pequeño.",
+          "options": [
+            "Der Pinsel ist groß.",
+            "Der Pinsel ist klein.",
+            "Der Bleistift ist klein."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Yo termino el cuadro grande.",
+          "options": [
+            "Ich beende das große Gemälde.",
+            "Ich male das große Gemälde.",
+            "Du beendest das große Gemälde."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El libro está en la mesa.",
+          "options": [
+            "Das Buch liegt auf dem Tisch.",
+            "Das Buch liegt auf dem Papier.",
+            "Der Pinsel liegt auf dem Tisch."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "Nosotros pintamos en la mesa grande.",
+          "options": [
+            "Wir malen am großen Tisch.",
+            "Wir schreiben am großen Tisch.",
+            "Sie malen am großen Tisch."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "spanish": "El cuadro pequeño es bonito y el cuadro grande es interesante.",
+          "options": [
+            "Das kleine Gemälde ist schön und das große Gemälde ist interessant.",
+            "Das große Gemälde ist schön und das kleine Gemälde ist interessant.",
+            "Das kleine Gemälde ist interessant und das große Gemälde ist schön."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Pinsel ist klein.",
+          "options": [
+            "El pincel es grande.",
+            "El pincel es pequeño.",
+            "El lápiz es pequeño."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Ich beende das große Gemälde.",
+          "options": [
+            "Yo pinto el cuadro grande.",
+            "Yo termino el cuadro grande.",
+            "Tú terminas el cuadro grande."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Das Buch liegt auf dem Tisch.",
+          "options": [
+            "El libro está en la mesa.",
+            "El libro está en el papel.",
+            "El pincel está en la mesa."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Wir malen am großen Tisch.",
+          "options": [
+            "Nosotros escribimos en la mesa grande.",
+            "Nosotros pintamos en la mesa grande.",
+            "Ellos pintan en la mesa grande."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Das kleine Gemälde ist schön.",
+          "options": [
+            "El cuadro grande es bonito.",
+            "El cuadro pequeño es bonito.",
+            "El cuadro pequeño es interesante."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "german": "Der Pinsel ist auf dem Tisch.",
+          "options": [
+            "El pincel está en la mesa.",
+            "El lápiz está en la mesa.",
+            "El pincel está en el libro."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    }
+  ]
+}
