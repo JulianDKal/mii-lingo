@@ -203,7 +203,7 @@ function initScene() {
 
           //This places the emit center slightly behind the character so that the particles dont go in front of it
           const characterHeadPosition = new THREE.Vector3(controlsTarget.x + 0.8, controlsTarget.y, controlsTarget.z - 0.8)
-          emitter.shoot('/textures/star_particle_white.png', 6, characterHeadPosition, 1.0, 0.5)
+          emitter.shoot('/textures/star_particle_white.png', 6, characterHeadPosition, 1.0, 0.35, 0.5)
           
           camTween.slerpTargetPos(controlsTarget, 1.4, controls2)
           camTween.slerpZoom(camera, 3.5, 1.4, () => {

@@ -16,7 +16,7 @@ export class ParticleEmitter {
         this.scene = scene
     }
 
-    shoot(spritePath: string, count: number, position: THREE.Vector3, radius: number, maxLife:number): void {
+    shoot(spritePath: string, count: number, position: THREE.Vector3, radius: number, particleScale: number, maxLife:number): void {
         const texture = this.getTexture(spritePath)
 
         for (let i = 0; i < count; i++) {
@@ -42,7 +42,7 @@ export class ParticleEmitter {
             // Place sprite on the sphere surface at the given radius
             sprite.position.copy(position).addScaledVector(dir, radius)
 
-            const scale = 0.35 + Math.random() * 0.1
+            const scale = particleScale + Math.random() * 0.1
             sprite.scale.set(scale, scale, 1)
 
             // Velocity points outward from the center (same direction as placement),

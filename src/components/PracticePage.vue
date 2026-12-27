@@ -12,6 +12,9 @@
             <div class="three-panel">
                 <div ref="threeContainer" class="three-canvas-container"></div>
             </div>
+            <button v-if="speechBubbleVisible" class="character-speech-bubble">
+                {{ characterSpeech }}
+            </button>
             <div v-if="lessonFinished" class="practice-panel">
                 <div class="speech-bubble">Lesson completed!</div>
                 <div style="height: 30%;"></div>
@@ -119,6 +122,9 @@
     const correctAnswer = ref(-1)
     const buttonFeedback = ref({ index: -1, type: '' })
 
+    const speechBubbleVisible = ref(false)
+    const characterSpeech = ref('')
+
     const clock = new THREE.Timer()
 
     function showVocabulary() {
@@ -129,7 +135,9 @@
         const ex = lesson.value.next()
         if (lesson.value.lessonCompleted) {
             lessonFinished.value = true
+            speechBubbleVisible.value = false;
             char?.playAnimation('winAnimation', false)
+            emitter.shoot('/textures/star_particle_white.png', 6, new THREE.Vector3(0, 1, -0.5), 1.0, 0.25, 0.5)
             return
         }
 
@@ -147,6 +155,16 @@
             correctAnswer.value = -1
         } else {
             lessonType.value = 'vocabulary'
+        }
+
+        if(ex.characterSentence !== '') {
+            char?.playAnimation('talkAnimation', false)
+            console.log(ex.characterSentence)
+            speechBubbleVisible.value = true;
+            characterSpeech.value = ex.characterSentence;
+        }
+        else {
+            speechBubbleVisible.value = false;
         }
     }
 
@@ -226,6 +244,7 @@
 
         const delta = clock.getDelta()
         if (char) char.update(delta)
+        if (emitter) emitter.update(delta)
         threeRenderer.render(threeScene, threeCamera)
     }
 
@@ -242,10 +261,7 @@
             showCurrentExercise()
         }
         if (event.key === 'p' && !event.repeat) {
-            // char?.playAnimation('waveAnimation', false)
-            // const ex = lesson.value.next()
-            buttonFeedback.value = { index: -1, type: '' }
-            correctAnswer.value = -1
+            emitter.shoot('/textures/star_particle_white.png', 6, new THREE.Vector3(0, 0.3, -0.5), 0.85, 0.25, 0.8)
         }
     }
 
@@ -443,6 +459,32 @@
         font-weight: 700;
         line-height: 1.3;
         color: #222;
+    }
+
+    .character-speech-bubble {
+        position: absolute;
+        left: 4vw;              
+        top: 13vh;
+        z-index: 20;
+        background: url('/images/thoughtBubble.svg') center / 100% 100% no-repeat;
+        border: none;
+        padding: 1.8rem 3rem 4.6rem;
+        box-sizing: border-box;
+        height: 30vh;
+        width: 30vw;
+        cursor: default;
+        font: inherit;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1.25;
+        color: #222;
+        text-align: center;
+        animation: float 2.4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50%      { transform: translateY(-8px); }
     }
 
     .vocabulary-panel {
