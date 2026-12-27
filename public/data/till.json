@@ -1,0 +1,619 @@
+{
+  "Lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Die Musik",
+      "vocabulary": [
+        { "spanish": "la música", "german": "die Musik" },
+        { "spanish": "escuchar", "german": "hören" },
+        { "spanish": "la canción", "german": "das Lied" },
+        { "spanish": "bonito", "german": "schön" },
+        { "spanish": "alto", "german": "laut" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo escucho música.",
+          "options": [
+            "Ich höre Musik.",
+            "Du hörst Musik.",
+            "Ich spiele Musik."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La canción es bonita.",
+          "options": [
+            "Das Lied ist laut.",
+            "Das Lied ist schön.",
+            "Die Musik ist schön."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La música es alta.",
+          "options": [
+            "Die Musik ist leise.",
+            "Die Musik ist laut.",
+            "Das Lied ist laut."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros escuchamos una canción bonita.",
+          "options": [
+            "Wir hören ein schönes Lied.",
+            "Wir hören eine laute Musik.",
+            "Sie hören ein schönes Lied."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La música es alta y la canción es bonita.",
+          "options": [
+            "Die Musik ist laut und das Lied ist schön.",
+            "Die Musik ist schön und das Lied ist laut.",
+            "Das Lied ist laut und die Musik ist schön."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich höre Musik.",
+          "options": [
+            "Yo escucho música.",
+            "Tú escuchas música.",
+            "Yo toco música."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Lied ist schön.",
+          "options": [
+            "La canción es alta.",
+            "La canción es bonita.",
+            "La música es bonita."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Musik ist laut.",
+          "options": [
+            "La música es baja.",
+            "La música es alta.",
+            "La canción es alta."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir hören ein schönes Lied.",
+          "options": [
+            "Nosotros escuchamos música alta.",
+            "Nosotros escuchamos una canción bonita.",
+            "Ellos escuchan una canción bonita."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Das Instrument",
+      "vocabulary": [
+        { "spanish": "el instrumento", "german": "das Instrument" },
+        { "spanish": "tocar", "german": "spielen" },
+        { "spanish": "la guitarra", "german": "die Gitarre" },
+        { "spanish": "el piano", "german": "das Klavier" },
+        { "spanish": "bien", "german": "gut" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo toco la guitarra.",
+          "options": [
+            "Ich spiele Gitarre.",
+            "Ich höre Gitarre.",
+            "Du spielst Gitarre."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El piano suena bien.",
+          "options": [
+            "Das Klavier klingt schlecht.",
+            "Das Klavier klingt gut.",
+            "Die Gitarre klingt gut."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El instrumento es nuevo.",
+          "options": [
+            "Das Instrument ist alt.",
+            "Das Instrument ist neu.",
+            "Die Gitarre ist neu."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros tocamos el piano bien.",
+          "options": [
+            "Wir spielen das Klavier gut.",
+            "Wir spielen das Klavier schlecht.",
+            "Sie spielen das Klavier gut."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La guitarra suena bien y el piano suena alto.",
+          "options": [
+            "Die Gitarre klingt gut und das Klavier klingt laut.",
+            "Die Gitarre klingt laut und das Klavier klingt gut.",
+            "Das Klavier klingt gut und die Gitarre klingt laut."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich spiele Gitarre.",
+          "options": [
+            "Yo escucho la guitarra.",
+            "Yo toco la guitarra.",
+            "Tú tocas la guitarra."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Klavier klingt gut.",
+          "options": [
+            "El piano suena mal.",
+            "El piano suena bien.",
+            "La guitarra suena bien."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Instrument ist neu.",
+          "options": [
+            "El instrumento es viejo.",
+            "El instrumento es nuevo.",
+            "La guitarra es nueva."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir spielen das Klavier gut.",
+          "options": [
+            "Nosotros tocamos el piano mal.",
+            "Nosotros tocamos el piano bien.",
+            "Ellos tocan el piano bien."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Gitarre klingt gut und das Klavier klingt laut.",
+          "options": [
+            "La guitarra suena alta y el piano suena bien.",
+            "La guitarra suena bien y el piano suena alto.",
+            "El piano suena bien y la guitarra suena alta."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Die Band",
+      "vocabulary": [
+        { "spanish": "la banda", "german": "die Band" },
+        { "spanish": "cantar", "german": "singen" },
+        { "spanish": "el cantante", "german": "der Sänger" },
+        { "spanish": "el ritmo", "german": "der Rhythmus" },
+        { "spanish": "mal", "german": "schlecht" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "La banda toca bien.",
+          "options": [
+            "Die Band spielt gut.",
+            "Die Band spielt schlecht.",
+            "Der Sänger spielt gut."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El cantante canta mal.",
+          "options": [
+            "Der Sänger singt gut.",
+            "Der Sänger singt schlecht.",
+            "Die Band singt schlecht."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El ritmo es rápido.",
+          "options": [
+            "Der Rhythmus ist langsam.",
+            "Der Rhythmus ist schnell.",
+            "Das Lied ist schnell."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros escuchamos la banda y cantamos.",
+          "options": [
+            "Wir hören die Band und singen.",
+            "Wir hören die Band und spielen.",
+            "Sie hören die Band und singen."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El cantante canta bien y la banda toca mal.",
+          "options": [
+            "Der Sänger singt gut und die Band spielt schlecht.",
+            "Der Sänger singt schlecht und die Band spielt gut.",
+            "Die Band singt gut und der Sänger spielt schlecht."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Band spielt gut.",
+          "options": [
+            "La banda toca mal.",
+            "La banda toca bien.",
+            "El cantante toca bien."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Sänger singt schlecht.",
+          "options": [
+            "El cantante canta bien.",
+            "El cantante canta mal.",
+            "La banda canta mal."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Rhythmus ist schnell.",
+          "options": [
+            "El ritmo es lento.",
+            "El ritmo es rápido.",
+            "La canción es rápida."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir hören die Band und singen.",
+          "options": [
+            "Nosotros escuchamos la banda y tocamos.",
+            "Nosotros escuchamos la banda y cantamos.",
+            "Ellos escuchan la banda y cantan."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Sänger singt gut und die Band spielt schlecht.",
+          "options": [
+            "El cantante canta mal y la banda toca bien.",
+            "El cantante canta bien y la banda toca mal.",
+            "La banda canta bien y el cantante toca mal."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Das Konzert",
+      "vocabulary": [
+        { "spanish": "el concierto", "german": "das Konzert" },
+        { "spanish": "el escenario", "german": "die Bühne" },
+        { "spanish": "el público", "german": "das Publikum" },
+        { "spanish": "aplaudir", "german": "applaudieren" },
+        { "spanish": "contento", "german": "zufrieden" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "La banda toca en el escenario.",
+          "options": [
+            "Die Band spielt auf der Bühne.",
+            "Die Band singt auf der Bühne.",
+            "Der Sänger spielt auf der Bühne."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El público aplaude.",
+          "options": [
+            "Das Publikum singt.",
+            "Das Publikum applaudiert.",
+            "Die Band applaudiert."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El concierto es largo.",
+          "options": [
+            "Das Konzert ist kurz.",
+            "Das Konzert ist lang.",
+            "Das Lied ist lang."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros estamos contentos en el concierto.",
+          "options": [
+            "Wir sind zufrieden beim Konzert.",
+            "Wir sind zufrieden auf der Bühne.",
+            "Sie sind zufrieden beim Konzert."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El público aplaude y la banda toca bien.",
+          "options": [
+            "Das Publikum applaudiert und die Band spielt gut.",
+            "Das Publikum singt und die Band spielt gut.",
+            "Das Publikum applaudiert und die Band spielt schlecht."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Band spielt auf der Bühne.",
+          "options": [
+            "La banda canta en el escenario.",
+            "La banda toca en el escenario.",
+            "El cantante toca en el escenario."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Publikum applaudiert.",
+          "options": [
+            "El público canta.",
+            "El público aplaude.",
+            "La banda aplaude."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Konzert ist lang.",
+          "options": [
+            "El concierto es corto.",
+            "El concierto es largo.",
+            "La canción es larga."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir sind zufrieden beim Konzert.",
+          "options": [
+            "Nosotros estamos contentos en el escenario.",
+            "Nosotros estamos contentos en el concierto.",
+            "Ellos están contentos en el concierto."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Publikum applaudiert und die Band spielt gut.",
+          "options": [
+            "El público canta y la banda toca bien.",
+            "El público aplaude y la banda toca bien.",
+            "El público aplaude y la banda toca mal."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Musik hören",
+      "vocabulary": [
+        { "spanish": "los auriculares", "german": "die Kopfhörer" },
+        { "spanish": "el volumen", "german": "die Lautstärke" },
+        { "spanish": "bajar", "german": "leiser machen" },
+        { "spanish": "subir", "german": "lauter machen" },
+        { "spanish": "el silencio", "german": "die Stille" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo escucho música con los auriculares.",
+          "options": [
+            "Ich höre Musik mit den Kopfhörern.",
+            "Ich höre Musik mit dem Klavier.",
+            "Du hörst Musik mit den Kopfhörern."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El volumen es alto.",
+          "options": [
+            "Die Lautstärke ist niedrig.",
+            "Die Lautstärke ist hoch.",
+            "Die Musik ist hoch."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo bajo el volumen.",
+          "options": [
+            "Ich mache die Lautstärke leiser.",
+            "Ich mache die Lautstärke lauter.",
+            "Du machst die Lautstärke leiser."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros subimos el volumen.",
+          "options": [
+            "Wir machen die Lautstärke lauter.",
+            "Wir machen die Lautstärke leiser.",
+            "Sie machen die Lautstärke lauter."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El silencio es bonito y la música es alta.",
+          "options": [
+            "Die Stille ist schön und die Musik ist laut.",
+            "Die Stille ist laut und die Musik ist schön.",
+            "Das Lied ist schön und die Musik ist laut."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich höre Musik mit den Kopfhörern.",
+          "options": [
+            "Yo escucho música con el piano.",
+            "Yo escucho música con los auriculares.",
+            "Tú escuchas música con los auriculares."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Lautstärke ist hoch.",
+          "options": [
+            "El volumen es bajo.",
+            "El volumen es alto.",
+            "La música es alta."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich mache die Lautstärke leiser.",
+          "options": [
+            "Yo subo el volumen.",
+            "Yo bajo el volumen.",
+            "Tú bajas el volumen."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir machen die Lautstärke lauter.",
+          "options": [
+            "Nosotros bajamos el volumen.",
+            "Nosotros subimos el volumen.",
+            "Ellos suben el volumen."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Stille ist schön und die Musik ist laut.",
+          "options": [
+            "El silencio es alto y la música es bonita.",
+            "El silencio es bonito y la música es alta.",
+            "La canción es bonita y la música es alta."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La guitarra suena bien y el cantante canta mal.",
+          "options": [
+            "Die Gitarre klingt gut und der Sänger singt schlecht.",
+            "Die Gitarre klingt schlecht und der Sänger singt gut.",
+            "Das Klavier klingt gut und der Sänger singt schlecht."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    }
+  ]
+}

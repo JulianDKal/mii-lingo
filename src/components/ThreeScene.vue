@@ -30,7 +30,7 @@ const showButtons = ref(false)
 
 const canvasContainer = ref(null)
 let scene, camera, renderer, controls, controls2, particleSystem, emitter = null
-let aaron = null, julian = null, nico = null
+let aaron = null, julian = null, nico = null, till = null, flo = null
 let characters = []
 let icamPos = new THREE.Vector3(-6.8, 5.2, 8.5);
 let camTween
@@ -41,7 +41,6 @@ const clock = new THREE.Timer()
 const viewHeight = 10                       // world units visible vertically
 
 function initScene() {
-  // Scene
   scene = new THREE.Scene()
   scene.background = new THREE.Color("white")
 
@@ -56,13 +55,11 @@ function initScene() {
     camera.position.set(icamPos.x, icamPos.y,icamPos.z)
     camera.lookAt(0, 0, 0)
 
-  // Renderer
   renderer = new THREE.WebGLRenderer({ antialias: true })
   renderer.setSize(window.innerWidth, window.innerHeight)
   renderer.shadowMap.enabled = true
   renderer.shadowMap.type = THREE.VSMShadowMap
   
-  // Mount the renderer's canvas to our container
   if (canvasContainer.value) {
     canvasContainer.value.appendChild(renderer.domElement)
   }
@@ -124,7 +121,6 @@ function initScene() {
     map.repeat.set(12, 12)
     }
 
-    // 3. Create floor material (MeshStandardMaterial is PBR material, the best choice)
     const floorMaterial = new THREE.MeshStandardMaterial({
     color: 0xffffff,
     map: albedoMap,
@@ -134,7 +130,7 @@ function initScene() {
     roughness: 1.0, 
 
     emissiveMap: emissiveMap,
-    emissive: 0xffffff,    // must be non-black or the map won't show
+    emissive: 0xffffff, 
     emissiveIntensity: 1.0,
 
     normalMap: normalMap
@@ -142,8 +138,8 @@ function initScene() {
 
     const floorGeometry = new THREE.PlaneGeometry(40, 40)
     const floorMesh = new THREE.Mesh(floorGeometry, floorMaterial)
-    floorMesh.rotation.x = -Math.PI / 2 // Lay flat
-    floorMesh.position.y = 0 // Place at grid height
+    floorMesh.rotation.x = -Math.PI / 2 
+    floorMesh.position.y = 0 
     floorMesh.receiveShadow = true
     scene.add(floorMesh)
 
@@ -157,7 +153,7 @@ function initScene() {
       position: new THREE.Vector3(0, 0, 0), 
       texture: particleTexture,
       particleMaxSize: 70,
-      timeToLive: 10 // How long each particle stays around +- one second
+      timeToLive: 10
     })
     scene.add(particleSystem.points)
 
@@ -170,7 +166,6 @@ function initScene() {
       raycaster.setFromCamera(mouse, camera)
       
       const clickableModels = characters.map(c => c.getModel())
-      // Only detect your model, not the entire scene
       const intersects = raycaster.intersectObjects(clickableModels, true)
       
       if (intersects.length > 0) {
@@ -248,6 +243,8 @@ function animate() {
   if(aaron) aaron.update(delta)
   if(julian) julian.update(delta)
   if(nico) nico.update(delta)
+  if(till) till.update(delta)
+  if(flo) flo.update(delta)
   
   renderer.render(scene, camera)
 }
@@ -293,12 +290,14 @@ onMounted(async () => {
   window.addEventListener('resize', onWindowResize);
 
   aaron = new Character("aaron", 0, new THREE.Vector2(0, 0),'/animations/aaron_mii_new.glb', scene)
-  julian = new Character("julian", 0, new THREE.Vector2(3, 4),'/animations/julian_mii.glb', scene)
+  julian = new Character("julian", 0, new THREE.Vector2(3, 4),'/animations/julian_mii_new.glb', scene)
   nico = new Character("nico", 0, new THREE.Vector2(-1, -2),'/animations/nico_mii.glb', scene)
+  till = new Character("till", 0, new THREE.Vector2(2.5, -1),'/animations/till_mii.glb', scene)
+  flo = new Character("flo", 0, new THREE.Vector2(-4.5, 2),'/animations/flo_mii.glb', scene)
   
 
-  await nico.ready
-  characters.push(aaron, julian, nico)
+  await flo.ready
+  characters.push(aaron, julian, nico, till, flo)
   
   if (appState.hasSeenIntro === true) {
     img.classList.remove('cover');
@@ -312,7 +311,6 @@ onMounted(async () => {
 
 onUnmounted(() => {
   window.removeEventListener('resize', onWindowResize)
-  // Clean up resources to prevent memory leaks
   if (renderer) {
     renderer.dispose()
   }

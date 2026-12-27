@@ -1,0 +1,619 @@
+{
+  "Lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Der Computer",
+      "vocabulary": [
+        { "spanish": "el ordenador", "german": "der Computer" },
+        { "spanish": "usar", "german": "benutzen" },
+        { "spanish": "la pantalla", "german": "der Bildschirm" },
+        { "spanish": "el teclado", "german": "die Tastatur" },
+        { "spanish": "nuevo", "german": "neu" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo uso el ordenador.",
+          "options": [
+            "Ich benutze den Computer.",
+            "Du benutzt den Computer.",
+            "Ich kaufe den Computer."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La pantalla es grande.",
+          "options": [
+            "Der Bildschirm ist klein.",
+            "Der Bildschirm ist groß.",
+            "Die Tastatur ist groß."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El teclado es nuevo.",
+          "options": [
+            "Die Tastatur ist neu.",
+            "Der Computer ist neu.",
+            "Die Tastatur ist groß."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros usamos el ordenador.",
+          "options": [
+            "Wir benutzen den Computer.",
+            "Sie benutzen den Computer.",
+            "Wir kaufen den Computer."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El ordenador nuevo es rápido.",
+          "options": [
+            "Der neue Computer ist schnell.",
+            "Der neue Bildschirm ist schnell.",
+            "Der Computer ist neu und langsam."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich benutze den Computer.",
+          "options": [
+            "Yo uso el ordenador.",
+            "Tú usas el ordenador.",
+            "Yo kaufe el ordenador."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Bildschirm ist groß.",
+          "options": [
+            "La pantalla es pequeña.",
+            "La pantalla es grande.",
+            "El teclado es grande."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Tastatur ist neu.",
+          "options": [
+            "El ordenador es nuevo.",
+            "El teclado es nuevo.",
+            "El teclado es grande."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir benutzen den Computer.",
+          "options": [
+            "Nosotros usamos el ordenador.",
+            "Ellos usan el ordenador.",
+            "Nosotros compramos el ordenador."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Das Gerät",
+      "vocabulary": [
+        { "spanish": "el aparato", "german": "das Gerät" },
+        { "spanish": "el móvil", "german": "das Handy" },
+        { "spanish": "encender", "german": "einschalten" },
+        { "spanish": "apagar", "german": "ausschalten" },
+        { "spanish": "la batería", "german": "der Akku" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo enciendo el móvil.",
+          "options": [
+            "Ich schalte das Handy ein.",
+            "Ich schalte das Handy aus.",
+            "Du schaltest das Handy ein."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El aparato es nuevo.",
+          "options": [
+            "Das Gerät ist alt.",
+            "Das Gerät ist neu.",
+            "Das Handy ist neu."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La batería es pequeña.",
+          "options": [
+            "Der Akku ist groß.",
+            "Der Akku ist klein.",
+            "Das Gerät ist klein."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros apagamos el ordenador.",
+          "options": [
+            "Wir schalten den Computer aus.",
+            "Wir schalten den Computer ein.",
+            "Sie schalten den Computer aus."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El móvil tiene una batería nueva.",
+          "options": [
+            "Das Handy hat einen neuen Akku.",
+            "Das Gerät hat einen neuen Akku.",
+            "Das Handy hat einen großen Bildschirm."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich schalte das Handy ein.",
+          "options": [
+            "Yo apago el móvil.",
+            "Yo enciendo el móvil.",
+            "Tú enciendes el móvil."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Gerät ist neu.",
+          "options": [
+            "El aparato es viejo.",
+            "El aparato es nuevo.",
+            "El móvil es nuevo."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Akku ist klein.",
+          "options": [
+            "La batería es grande.",
+            "La batería es pequeña.",
+            "El aparato es pequeño."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir schalten den Computer aus.",
+          "options": [
+            "Nosotros encendemos el ordenador.",
+            "Nosotros apagamos el ordenador.",
+            "Ellos apagan el ordenador."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Handy hat einen neuen Akku.",
+          "options": [
+            "El móvil tiene una batería nueva.",
+            "El aparato tiene una batería nueva.",
+            "El móvil tiene una pantalla grande."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Das Internet",
+      "vocabulary": [
+        { "spanish": "internet", "german": "das Internet" },
+        { "spanish": "la red", "german": "das Netz" },
+        { "spanish": "descargar", "german": "herunterladen" },
+        { "spanish": "el archivo", "german": "die Datei" },
+        { "spanish": "rápido", "german": "schnell" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo uso internet.",
+          "options": [
+            "Ich benutze das Internet.",
+            "Ich benutze das Netz.",
+            "Du benutzt das Internet."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La red es rápida.",
+          "options": [
+            "Das Netz ist langsam.",
+            "Das Netz ist schnell.",
+            "Die Datei ist schnell."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo descargo un archivo.",
+          "options": [
+            "Ich lade eine Datei herunter.",
+            "Ich öffne eine Datei.",
+            "Du lädst eine Datei herunter."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El archivo es grande.",
+          "options": [
+            "Die Datei ist klein.",
+            "Die Datei ist groß.",
+            "Das Netz ist groß."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros descargamos el archivo rápido.",
+          "options": [
+            "Wir laden die Datei schnell herunter.",
+            "Wir laden die Datei langsam herunter.",
+            "Sie laden die Datei schnell herunter."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich benutze das Internet.",
+          "options": [
+            "Yo uso la red.",
+            "Yo uso internet.",
+            "Tú usas internet."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Netz ist schnell.",
+          "options": [
+            "La red es lenta.",
+            "La red es rápida.",
+            "El archivo es rápido."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich lade eine Datei herunter.",
+          "options": [
+            "Yo abro un archivo.",
+            "Yo descargo un archivo.",
+            "Tú descargas un archivo."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Datei ist groß.",
+          "options": [
+            "El archivo es pequeño.",
+            "El archivo es grande.",
+            "La red es grande."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir laden die Datei schnell herunter.",
+          "options": [
+            "Nosotros descargamos el archivo rápido.",
+            "Nosotros descargamos el archivo lento.",
+            "Ellos descargan el archivo rápido."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Der Bildschirm und die Tastatur",
+      "vocabulary": [
+        { "spanish": "el ratón", "german": "die Maus" },
+        { "spanish": "hacer clic", "german": "klicken" },
+        { "spanish": "abrir", "german": "öffnen" },
+        { "spanish": "cerrar", "german": "schließen" },
+        { "spanish": "la ventana", "german": "das Fenster" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo hago clic con el ratón.",
+          "options": [
+            "Ich klicke mit der Maus.",
+            "Ich benutze die Tastatur.",
+            "Du klickst mit der Maus."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo abro una ventana.",
+          "options": [
+            "Ich schließe ein Fenster.",
+            "Ich öffne ein Fenster.",
+            "Du öffnest ein Fenster."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La ventana es pequeña.",
+          "options": [
+            "Das Fenster ist groß.",
+            "Das Fenster ist klein.",
+            "Der Bildschirm ist klein."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros cerramos la ventana.",
+          "options": [
+            "Wir schließen das Fenster.",
+            "Wir öffnen das Fenster.",
+            "Sie schließen das Fenster."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo hago clic y abro el archivo.",
+          "options": [
+            "Ich klicke und öffne die Datei.",
+            "Ich klicke und schließe die Datei.",
+            "Ich klicke und lade die Datei herunter."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich klicke mit der Maus.",
+          "options": [
+            "Yo hago clic con el teclado.",
+            "Yo hago clic con el ratón.",
+            "Tú haces clic con el ratón."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich öffne ein Fenster.",
+          "options": [
+            "Yo cierro una ventana.",
+            "Yo abro una ventana.",
+            "Tú abres una ventana."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Fenster ist klein.",
+          "options": [
+            "La ventana es grande.",
+            "La ventana es pequeña.",
+            "La pantalla es pequeña."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir schließen das Fenster.",
+          "options": [
+            "Nosotros abrimos la ventana.",
+            "Nosotros cerramos la ventana.",
+            "Ellos cierran la ventana."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich klicke und öffne die Datei.",
+          "options": [
+            "Yo hago clic y cierro el archivo.",
+            "Yo hago clic y abro el archivo.",
+            "Yo hago clic y descargo el archivo."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Die Technik im Alltag",
+      "vocabulary": [
+        { "spanish": "el programa", "german": "das Programm" },
+        { "spanish": "guardar", "german": "speichern" },
+        { "spanish": "el mensaje", "german": "die Nachricht" },
+        { "spanish": "enviar", "german": "senden" },
+        { "spanish": "contento", "german": "zufrieden" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo abro el programa.",
+          "options": [
+            "Ich öffne das Programm.",
+            "Ich schließe das Programm.",
+            "Du öffnest das Programm."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo guardo el archivo.",
+          "options": [
+            "Ich speichere die Datei.",
+            "Ich öffne die Datei.",
+            "Du speicherst die Datei."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo envío un mensaje.",
+          "options": [
+            "Ich lese eine Nachricht.",
+            "Ich sende eine Nachricht.",
+            "Du sendest eine Nachricht."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El mensaje es largo.",
+          "options": [
+            "Die Nachricht ist kurz.",
+            "Die Nachricht ist lang.",
+            "Das Programm ist lang."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros guardamos el programa y enviamos un mensaje.",
+          "options": [
+            "Wir speichern das Programm und senden eine Nachricht.",
+            "Wir öffnen das Programm und senden eine Nachricht.",
+            "Wir speichern das Programm und lesen eine Nachricht."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich öffne das Programm.",
+          "options": [
+            "Yo cierro el programa.",
+            "Yo abro el programa.",
+            "Tú abres el programa."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich speichere die Datei.",
+          "options": [
+            "Yo abro el archivo.",
+            "Yo guardo el archivo.",
+            "Tú guardas el archivo."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich sende eine Nachricht.",
+          "options": [
+            "Yo leo un mensaje.",
+            "Yo envío un mensaje.",
+            "Tú envías un mensaje."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Nachricht ist lang.",
+          "options": [
+            "El mensaje es corto.",
+            "El mensaje es largo.",
+            "El programa es largo."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir speichern das Programm und senden eine Nachricht.",
+          "options": [
+            "Nosotros abrimos el programa y enviamos un mensaje.",
+            "Nosotros guardamos el programa y enviamos un mensaje.",
+            "Nosotros guardamos el programa y leemos un mensaje."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El ordenador es nuevo y el teclado es pequeño.",
+          "options": [
+            "Der Computer ist neu und die Tastatur ist klein.",
+            "Der Computer ist klein und die Tastatur ist neu.",
+            "Der Bildschirm ist neu und die Tastatur ist klein."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    }
+  ]
+}

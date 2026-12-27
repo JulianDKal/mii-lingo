@@ -1,0 +1,619 @@
+{
+  "Lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Die Natur",
+      "vocabulary": [
+        { "spanish": "la naturaleza", "german": "die Natur" },
+        { "spanish": "el árbol", "german": "der Baum" },
+        { "spanish": "la flor", "german": "die Blume" },
+        { "spanish": "verde", "german": "grün" },
+        { "spanish": "grande", "german": "groß" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "El árbol es grande.",
+          "options": [
+            "Der Baum ist klein.",
+            "Der Baum ist groß.",
+            "Die Blume ist groß."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La flor es verde.",
+          "options": [
+            "Die Blume ist rot.",
+            "Die Blume ist grün.",
+            "Der Baum ist grün."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Yo veo la naturaleza.",
+          "options": [
+            "Ich sehe die Natur.",
+            "Ich liebe die Natur.",
+            "Du siehst die Natur."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros vemos un árbol grande.",
+          "options": [
+            "Wir sehen einen großen Baum.",
+            "Wir sehen eine große Blume.",
+            "Sie sehen einen großen Baum."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La naturaleza es verde y el árbol es grande.",
+          "options": [
+            "Die Natur ist grün und der Baum ist groß.",
+            "Die Natur ist groß und der Baum ist grün.",
+            "Die Blume ist grün und der Baum ist groß."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Baum ist groß.",
+          "options": [
+            "El árbol es pequeño.",
+            "El árbol es grande.",
+            "La flor es grande."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Blume ist grün.",
+          "options": [
+            "La flor es roja.",
+            "La flor es verde.",
+            "El árbol es verde."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Ich sehe die Natur.",
+          "options": [
+            "Yo amo la naturaleza.",
+            "Yo veo la naturaleza.",
+            "Tú ves la naturaleza."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir sehen einen großen Baum.",
+          "options": [
+            "Nosotros vemos una flor grande.",
+            "Nosotros vemos un árbol grande.",
+            "Ellos ven un árbol grande."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Die Tiere",
+      "vocabulary": [
+        { "spanish": "el animal", "german": "das Tier" },
+        { "spanish": "el perro", "german": "der Hund" },
+        { "spanish": "el gato", "german": "die Katze" },
+        { "spanish": "comer", "german": "fressen" },
+        { "spanish": "pequeño", "german": "klein" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "El perro come.",
+          "options": [
+            "Der Hund frisst.",
+            "Die Katze frisst.",
+            "Der Hund läuft."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El gato es pequeño.",
+          "options": [
+            "Die Katze ist groß.",
+            "Die Katze ist klein.",
+            "Der Hund ist klein."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El animal come en el árbol.",
+          "options": [
+            "Das Tier frisst auf dem Baum.",
+            "Das Tier läuft auf dem Baum.",
+            "Der Hund frisst auf dem Baum."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros vemos un perro pequeño.",
+          "options": [
+            "Wir sehen einen kleinen Hund.",
+            "Wir sehen eine kleine Katze.",
+            "Sie sehen einen kleinen Hund."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El perro es grande y el gato es pequeño.",
+          "options": [
+            "Der Hund ist groß und die Katze ist klein.",
+            "Der Hund ist klein und die Katze ist groß.",
+            "Das Tier ist groß und die Katze ist klein."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Hund frisst.",
+          "options": [
+            "El gato come.",
+            "El perro come.",
+            "El perro corre."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Katze ist klein.",
+          "options": [
+            "El gato es grande.",
+            "El gato es pequeño.",
+            "El perro es pequeño."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Tier frisst auf dem Baum.",
+          "options": [
+            "El animal corre en el árbol.",
+            "El animal come en el árbol.",
+            "El perro come en el árbol."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir sehen einen kleinen Hund.",
+          "options": [
+            "Nosotros vemos un gato pequeño.",
+            "Nosotros vemos un perro pequeño.",
+            "Ellos ven un perro pequeño."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Hund ist groß und die Katze ist klein.",
+          "options": [
+            "El perro es pequeño y el gato es grande.",
+            "El perro es grande y el gato es pequeño.",
+            "El animal es grande y el gato es pequeño."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Der Wald",
+      "vocabulary": [
+        { "spanish": "el bosque", "german": "der Wald" },
+        { "spanish": "la hoja", "german": "das Blatt" },
+        { "spanish": "el agua", "german": "das Wasser" },
+        { "spanish": "beber", "german": "trinken" },
+        { "spanish": "bonito", "german": "schön" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "El bosque es bonito.",
+          "options": [
+            "Der Wald ist groß.",
+            "Der Wald ist schön.",
+            "Der Baum ist schön."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La hoja es verde.",
+          "options": [
+            "Das Blatt ist rot.",
+            "Das Blatt ist grün.",
+            "Der Wald ist grün."
+          ],
+          "correctOption": 1,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El animal bebe agua.",
+          "options": [
+            "Das Tier trinkt Wasser.",
+            "Das Tier frisst Wasser.",
+            "Der Hund trinkt Wasser."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros vemos el bosque bonito.",
+          "options": [
+            "Wir sehen den schönen Wald.",
+            "Wir sehen den großen Wald.",
+            "Sie sehen den schönen Wald."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El bosque es grande y el agua es bonita.",
+          "options": [
+            "Der Wald ist groß und das Wasser ist schön.",
+            "Der Wald ist schön und das Wasser ist groß.",
+            "Der Baum ist groß und das Wasser ist schön."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Wald ist schön.",
+          "options": [
+            "El bosque es grande.",
+            "El bosque es bonito.",
+            "El árbol es bonito."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Blatt ist grün.",
+          "options": [
+            "La hoja es roja.",
+            "La hoja es verde.",
+            "El bosque es verde."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Tier trinkt Wasser.",
+          "options": [
+            "El animal come agua.",
+            "El animal bebe agua.",
+            "El perro bebe agua."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir sehen den schönen Wald.",
+          "options": [
+            "Nosotros vemos el bosque grande.",
+            "Nosotros vemos el bosque bonito.",
+            "Ellos ven el bosque bonito."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Wald ist groß und das Wasser ist schön.",
+          "options": [
+            "El bosque es bonito y el agua es grande.",
+            "El bosque es grande y el agua es bonita.",
+            "El árbol es grande y el agua es bonita."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Der Himmel",
+      "vocabulary": [
+        { "spanish": "el cielo", "german": "der Himmel" },
+        { "spanish": "el sol", "german": "die Sonne" },
+        { "spanish": "la luna", "german": "der Mond" },
+        { "spanish": "brillar", "german": "scheinen" },
+        { "spanish": "azul", "german": "blau" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "El cielo es azul.",
+          "options": [
+            "Der Himmel ist grün.",
+            "Der Himmel ist blau.",
+            "Die Sonne ist blau."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El sol brilla.",
+          "options": [
+            "Die Sonne scheint.",
+            "Der Mond scheint.",
+            "Die Sonne ist groß."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "La luna brilla en el cielo.",
+          "options": [
+            "Der Mond scheint am Himmel.",
+            "Die Sonne scheint am Himmel.",
+            "Der Mond ist am Himmel."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros vemos el sol y la luna.",
+          "options": [
+            "Wir sehen die Sonne und den Mond.",
+            "Wir sehen den Himmel und den Mond.",
+            "Sie sehen die Sonne und den Mond."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El cielo es azul y el sol brilla.",
+          "options": [
+            "Der Himmel ist blau und die Sonne scheint.",
+            "Der Himmel ist groß und die Sonne scheint.",
+            "Der Himmel ist blau und der Mond scheint."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Himmel ist blau.",
+          "options": [
+            "El cielo es verde.",
+            "El cielo es azul.",
+            "El sol es azul."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Die Sonne scheint.",
+          "options": [
+            "La luna brilla.",
+            "El sol brilla.",
+            "El sol es grande."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Mond scheint am Himmel.",
+          "options": [
+            "El sol brilla en el cielo.",
+            "La luna brilla en el cielo.",
+            "La luna está en el cielo."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir sehen die Sonne und den Mond.",
+          "options": [
+            "Nosotros vemos el cielo y la luna.",
+            "Nosotros vemos el sol y la luna.",
+            "Ellos ven el sol y la luna."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Himmel ist blau und die Sonne scheint.",
+          "options": [
+            "El cielo es grande y el sol brilla.",
+            "El cielo es azul y el sol brilla.",
+            "El cielo es azul y la luna brilla."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        }
+      ]
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Das Wetter",
+      "vocabulary": [
+        { "spanish": "el tiempo", "german": "das Wetter" },
+        { "spanish": "la lluvia", "german": "der Regen" },
+        { "spanish": "el viento", "german": "der Wind" },
+        { "spanish": "llover", "german": "regnen" },
+        { "spanish": "frío", "german": "kalt" }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "sentence": "El tiempo es frío.",
+          "options": [
+            "Das Wetter ist warm.",
+            "Das Wetter ist kalt.",
+            "Der Wind ist kalt."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Llueve en el bosque.",
+          "options": [
+            "Es regnet im Wald.",
+            "Es regnet auf dem Baum.",
+            "Der Wind weht im Wald."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Was könnte dieser Satz bedeuten?"
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El viento es rápido.",
+          "options": [
+            "Der Wind ist langsam.",
+            "Der Wind ist schnell.",
+            "Der Regen ist schnell."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Nosotros vemos la lluvia y el viento.",
+          "options": [
+            "Wir sehen den Regen und den Wind.",
+            "Wir sehen das Wasser und den Wind.",
+            "Sie sehen den Regen und den Wind."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El tiempo es frío y llueve en el bosque.",
+          "options": [
+            "Das Wetter ist kalt und es regnet im Wald.",
+            "Das Wetter ist kalt und der Wind weht im Wald.",
+            "Das Wetter ist schön und es regnet im Wald."
+          ],
+          "correctOption": 0,
+          "characterSentence": "Hm, der ist nicht so einfach."
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Wetter ist kalt.",
+          "options": [
+            "El tiempo es caliente.",
+            "El tiempo es frío.",
+            "El viento es frío."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Es regnet im Wald.",
+          "options": [
+            "Llueve en el árbol.",
+            "Llueve en el bosque.",
+            "El viento sopla en el bosque."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Der Wind ist schnell.",
+          "options": [
+            "El viento es lento.",
+            "El viento es rápido.",
+            "La lluvia es rápida."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Wir sehen den Regen und den Wind.",
+          "options": [
+            "Nosotros vemos el agua y el viento.",
+            "Nosotros vemos la lluvia y el viento.",
+            "Ellos ven la lluvia y el viento."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "Das Wetter ist kalt und es regnet im Wald.",
+          "options": [
+            "El tiempo es frío y el viento sopla en el bosque.",
+            "El tiempo es frío y llueve en el bosque.",
+            "El tiempo es bonito y llueve en el bosque."
+          ],
+          "correctOption": 1,
+          "characterSentence": ""
+        },
+        {
+          "type": "multipleChoice",
+          "sentence": "El árbol es grande y el cielo es azul.",
+          "options": [
+            "Der Baum ist groß und der Himmel ist blau.",
+            "Der Baum ist blau und der Himmel ist groß.",
+            "Die Blume ist groß und der Himmel ist blau."
+          ],
+          "correctOption": 0,
+          "characterSentence": ""
+        }
+      ]
+    }
+  ]
+}
