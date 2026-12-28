@@ -13,7 +13,7 @@
       "exercises": [
         {
           "type": "multipleChoice",
-          "spanish": "Yo leo un libro.",
+          "sentence": "Yo leo un libro.",
           "options": [
             "Ich lese ein Buch.",
             "Du liest ein Buch.",
@@ -24,7 +24,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El libro es interesante.",
+          "sentence": "El libro es interesante.",
           "options": [
             "Das Buch ist lang.",
             "Das Buch ist interessant.",
@@ -35,7 +35,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "La página es blanca.",
+          "sentence": "La página es blanca.",
           "options": [
             "Die Seite ist weiß.",
             "Das Papier ist weiß.",
@@ -46,7 +46,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "Nosotros leemos un libro.",
+          "sentence": "Nosotros leemos un libro.",
           "options": [
             "Wir lesen ein Buch.",
             "Sie lesen ein Buch.",
@@ -57,7 +57,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El papel es para el libro.",
+          "sentence": "El papel es para el libro.",
           "options": [
             "Das Papier ist für das Buch.",
             "Das Buch ist für das Papier.",
@@ -68,7 +68,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Ich lese ein Buch.",
+          "sentence": "Ich lese ein Buch.",
           "options": [
             "Yo leo un libro.",
             "Tú lees un libro.",
@@ -79,7 +79,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Das Buch ist interessant.",
+          "sentence": "Das Buch ist interessant.",
           "options": [
             "El libro es largo.",
             "El libro es interesante.",
@@ -90,7 +90,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Die Seite ist weiß.",
+          "sentence": "Die Seite ist weiß.",
           "options": [
             "El papel es blanco.",
             "La página es blanca.",
@@ -114,7 +114,7 @@
       "exercises": [
         {
           "type": "multipleChoice",
-          "spanish": "Yo escribo una carta.",
+          "sentence": "Yo escribo una carta.",
           "options": [
             "Ich schreibe einen Brief.",
             "Ich lese einen Brief.",
@@ -125,7 +125,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "Tú escribes con el lápiz.",
+          "sentence": "Tú escribes con el lápiz.",
           "options": [
             "Du schreibst mit dem Bleistift.",
             "Ich schreibe mit dem Bleistift.",
@@ -136,7 +136,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "La palabra es larga.",
+          "sentence": "La palabra es larga.",
           "options": [
             "Das Wort ist lang.",
             "Der Brief ist lang.",
@@ -147,7 +147,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "Nosotros escribimos bien.",
+          "sentence": "Nosotros escribimos bien.",
           "options": [
             "Wir schreiben gut.",
             "Wir lesen gut.",
@@ -158,7 +158,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El lápiz es para escribir.",
+          "sentence": "El lápiz es para escribir.",
           "options": [
             "Der Bleistift ist zum Schreiben.",
             "Der Bleistift ist zum Lesen.",
@@ -169,7 +169,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Ich schreibe einen Brief.",
+          "sentence": "Ich schreibe einen Brief.",
           "options": [
             "Yo leo una carta.",
             "Yo escribo una carta.",
@@ -180,7 +180,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Du schreibst mit dem Bleistift.",
+          "sentence": "Du schreibst mit dem Bleistift.",
           "options": [
             "Yo escribo con el lápiz.",
             "Tú escribes con el lápiz.",
@@ -191,7 +191,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Das Wort ist lang.",
+          "sentence": "Das Wort ist lang.",
           "options": [
             "La palabra es larga.",
             "La carta es larga.",
@@ -202,7 +202,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Wir schreiben gut.",
+          "sentence": "Wir schreiben gut.",
           "options": [
             "Nosotros leemos bien.",
             "Nosotros escribimos bien.",
@@ -226,7 +226,7 @@
       "exercises": [
         {
           "type": "multipleChoice",
-          "spanish": "Yo pinto un cuadro.",
+          "sentence": "Yo pinto un cuadro.",
           "options": [
             "Ich male ein Gemälde.",
             "Ich lese ein Gemälde.",
@@ -237,7 +237,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El cuadro es bonito.",
+          "sentence": "El cuadro es bonito.",
           "options": [
             "Das Gemälde ist groß.",
             "Das Gemälde ist schön.",
@@ -248,7 +248,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El color es rojo.",
+          "sentence": "El color es rojo.",
           "options": [
             "Die Farbe ist rot.",
             "Das Gemälde ist rot.",
@@ -259,7 +259,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "Nosotros pintamos con muchos colores.",
+          "sentence": "Nosotros pintamos con muchos colores.",
           "options": [
             "Wir malen mit vielen Farben.",
             "Wir schreiben mit vielen Farben.",
@@ -270,7 +270,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El arte es interesante y el cuadro es bonito.",
+          "sentence": "El arte es interesante y el cuadro es bonito.",
           "options": [
             "Die Kunst ist interessant und das Gemälde ist schön.",
             "Die Kunst ist schön und das Gemälde ist interessant.",
@@ -281,7 +281,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El libro tiene un cuadro bonito.",
+          "sentence": "El libro tiene un cuadro bonito.",
           "options": [
             "Das Buch hat ein schönes Gemälde.",
             "Das Buch hat eine schöne Farbe.",
@@ -292,7 +292,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Ich male ein Gemälde.",
+          "sentence": "Ich male ein Gemälde.",
           "options": [
             "Yo leo un cuadro.",
             "Yo pinto un cuadro.",
@@ -303,7 +303,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Das Gemälde ist schön.",
+          "sentence": "Das Gemälde ist schön.",
           "options": [
             "El cuadro es grande.",
             "El cuadro es bonito.",
@@ -314,7 +314,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Die Farbe ist rot.",
+          "sentence": "Die Farbe ist rot.",
           "options": [
             "El cuadro es rojo.",
             "El color es rojo.",
@@ -325,7 +325,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Wir malen mit vielen Farben.",
+          "sentence": "Wir malen mit vielen Farben.",
           "options": [
             "Nosotros escribimos con muchos colores.",
             "Nosotros pintamos con muchos colores.",
@@ -349,7 +349,7 @@
       "exercises": [
         {
           "type": "multipleChoice",
-          "spanish": "Yo leo una historia nueva.",
+          "sentence": "Yo leo una historia nueva.",
           "options": [
             "Ich lese eine neue Geschichte.",
             "Ich schreibe eine neue Geschichte.",
@@ -360,7 +360,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El dibujo es bonito.",
+          "sentence": "El dibujo es bonito.",
           "options": [
             "Die Zeichnung ist groß.",
             "Die Zeichnung ist schön.",
@@ -371,7 +371,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "Nosotros miramos el cuadro en la biblioteca.",
+          "sentence": "Nosotros miramos el cuadro en la biblioteca.",
           "options": [
             "Wir schauen das Gemälde in der Bibliothek an.",
             "Wir malen das Gemälde in der Bibliothek.",
@@ -382,7 +382,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El libro nuevo tiene dibujos bonitos.",
+          "sentence": "El libro nuevo tiene dibujos bonitos.",
           "options": [
             "Das neue Buch hat schöne Zeichnungen.",
             "Das neue Buch hat schöne Farben.",
@@ -393,7 +393,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "Yo escribo una historia y pinto un dibujo.",
+          "sentence": "Yo escribo una historia y pinto un dibujo.",
           "options": [
             "Ich schreibe eine Geschichte und male eine Zeichnung.",
             "Ich lese eine Geschichte und male eine Zeichnung.",
@@ -404,7 +404,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Ich lese eine neue Geschichte.",
+          "sentence": "Ich lese eine neue Geschichte.",
           "options": [
             "Yo escribo una historia nueva.",
             "Yo leo una historia nueva.",
@@ -415,7 +415,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Die Zeichnung ist schön.",
+          "sentence": "Die Zeichnung ist schön.",
           "options": [
             "El dibujo es grande.",
             "El dibujo es bonito.",
@@ -426,7 +426,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Wir schauen das Gemälde in der Bibliothek an.",
+          "sentence": "Wir schauen das Gemälde in der Bibliothek an.",
           "options": [
             "Nosotros pintamos el cuadro en la biblioteca.",
             "Nosotros miramos el cuadro en la biblioteca.",
@@ -437,7 +437,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Das neue Buch hat schöne Zeichnungen.",
+          "sentence": "Das neue Buch hat schöne Zeichnungen.",
           "options": [
             "El libro nuevo tiene dibujos bonitos.",
             "El libro nuevo tiene colores bonitos.",
@@ -448,7 +448,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Ich schreibe eine Geschichte und male eine Zeichnung.",
+          "sentence": "Ich schreibe eine Geschichte und male eine Zeichnung.",
           "options": [
             "Yo leo una historia y pinto un dibujo.",
             "Yo escribo una historia y pinto un dibujo.",
@@ -472,7 +472,7 @@
       "exercises": [
         {
           "type": "multipleChoice",
-          "spanish": "El pincel es pequeño.",
+          "sentence": "El pincel es pequeño.",
           "options": [
             "Der Pinsel ist groß.",
             "Der Pinsel ist klein.",
@@ -483,7 +483,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "Yo termino el cuadro grande.",
+          "sentence": "Yo termino el cuadro grande.",
           "options": [
             "Ich beende das große Gemälde.",
             "Ich male das große Gemälde.",
@@ -494,7 +494,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El libro está en la mesa.",
+          "sentence": "El libro está en la mesa.",
           "options": [
             "Das Buch liegt auf dem Tisch.",
             "Das Buch liegt auf dem Papier.",
@@ -505,7 +505,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "Nosotros pintamos en la mesa grande.",
+          "sentence": "Nosotros pintamos en la mesa grande.",
           "options": [
             "Wir malen am großen Tisch.",
             "Wir schreiben am großen Tisch.",
@@ -516,7 +516,7 @@
         },
         {
           "type": "multipleChoice",
-          "spanish": "El cuadro pequeño es bonito y el cuadro grande es interesante.",
+          "sentence": "El cuadro pequeño es bonito y el cuadro grande es interesante.",
           "options": [
             "Das kleine Gemälde ist schön und das große Gemälde ist interessant.",
             "Das große Gemälde ist schön und das kleine Gemälde ist interessant.",
@@ -527,7 +527,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Der Pinsel ist klein.",
+          "sentence": "Der Pinsel ist klein.",
           "options": [
             "El pincel es grande.",
             "El pincel es pequeño.",
@@ -538,7 +538,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Ich beende das große Gemälde.",
+          "sentence": "Ich beende das große Gemälde.",
           "options": [
             "Yo pinto el cuadro grande.",
             "Yo termino el cuadro grande.",
@@ -549,7 +549,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Das Buch liegt auf dem Tisch.",
+          "sentence": "Das Buch liegt auf dem Tisch.",
           "options": [
             "El libro está en la mesa.",
             "El libro está en el papel.",
@@ -560,7 +560,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Wir malen am großen Tisch.",
+          "sentence": "Wir malen am großen Tisch.",
           "options": [
             "Nosotros escribimos en la mesa grande.",
             "Nosotros pintamos en la mesa grande.",
@@ -571,7 +571,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Das kleine Gemälde ist schön.",
+          "sentence": "Das kleine Gemälde ist schön.",
           "options": [
             "El cuadro grande es bonito.",
             "El cuadro pequeño es bonito.",
@@ -582,7 +582,7 @@
         },
         {
           "type": "multipleChoice",
-          "german": "Der Pinsel ist auf dem Tisch.",
+          "sentence": "Der Pinsel ist auf dem Tisch.",
           "options": [
             "El pincel está en la mesa.",
             "El lápiz está en la mesa.",

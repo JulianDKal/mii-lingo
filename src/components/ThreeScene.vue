@@ -3,8 +3,8 @@
   <div ref="canvasContainer" class="scene-container"></div>
 
   <div v-if="showButtons" class="action-buttons">
-    <button @click="goBackZoomOut">Back</button>
-    <button @click="startPractice">Start</button>
+    <button class="go-back-button" @click="goBackZoomOut"></button>
+    <button class="start-button" @click="startPractice"></button>
   </div>
 </template>
 
@@ -327,18 +327,18 @@ onUnmounted(() => {
 
 .action-buttons {
   position: fixed;
-  bottom: 24px;
+  bottom: 80px;
   right: 24px;
-  width: 40%;
-  height: 35%;
+  width: 40vw;
+  height: 35vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 30px;
   z-index: 20;
 }
 
-.action-buttons button {
+/* .action-buttons button {
   background: url('/public/images/speechBubble_yellow.svg') center / 100% 100% no-repeat;
   border: none;
   padding: 1rem 1.5rem;
@@ -347,14 +347,36 @@ onUnmounted(() => {
   font: inherit;
   font-weight: 600;
   font-size: 40px;
-  width: 70%;
-  min-height: 40%;
+  width: 70vw;
+  min-height: 40vh;
   transition: filter 0.15s ease;
+} */
+
+.go-back-button {
+  background: url('/public/images/goBackButton.png') center / 100% 100% no-repeat;
+  border: none;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  color: #222;
+  width: 28vw;
+  height: 20vh;
+  transition: transform 0.15s ease;
+}
+
+.start-button {
+  background: url('/public/images/startLessonButton.png') center / 100% 100% no-repeat;
+  border: none;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  color: #222;
+  width: 28vw;
+  height: 20vh;
+  transition: transform 0.15s ease;
 }
 
 .action-buttons button:hover {
   animation: shake 0.35s ease-in-out;
-  filter: brightness(0.95);
+  transform: scale(1.05);
 }
 
 .screen-transition-img {

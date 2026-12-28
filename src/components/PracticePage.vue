@@ -267,12 +267,15 @@
 
     onMounted(async () => {
         try {
-            lesson.value = new Lesson()
-            await lesson.value.getLesson('/data/nico.json', 0)
 
             showVocabulary()
 
             initThreePanel()
+            // await char.ready()
+
+            lesson.value = new Lesson()
+            await lesson.value.getLesson(char.dialoguePath, 0)
+
             animateThreePanel()
         } catch (err) {
             console.error('Failed to load lesson:', err)

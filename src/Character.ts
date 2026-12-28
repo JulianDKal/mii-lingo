@@ -8,6 +8,7 @@ export class Character {
   mixer: THREE.AnimationMixer | null = null
   model: THREE.Group | null = null
   modelPath: string
+  dialoguePath: string //This is the path to the .json file that contains all the lessons
   ready: Promise<void> //This fires when the character finished loading, in other screens we can use this to set some attributes
 
   actions: Record<string, THREE.AnimationAction> = {}
@@ -19,6 +20,7 @@ export class Character {
     this.level = level
     this.position = posXZ
     this.modelPath = modelPath
+    this.dialoguePath = `/data/${this.name}.json`;
 
     this.loader = new GLTFLoader()
     this.ready = this.loadModel(modelPath, scene)
