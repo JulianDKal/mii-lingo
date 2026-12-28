@@ -123,6 +123,29 @@ export class Character {
     if (this.mixer) this.mixer.update(delta)
   }
 
+
+  storeProgress(levelID: number): void {
+    const key = this.name
+    const stored = localStorage.getItem(key)
+
+    if (stored === null) {
+      localStorage.setItem(key, '1')
+      console.log('Reset level to 1!')
+      return
+    }
+
+    const storedLevel = parseInt(stored, 10)
+    if (Number.isNaN(storedLevel)) {
+      localStorage.setItem(key, '1')
+      return
+    }
+
+    if (levelID > storedLevel) {
+      localStorage.setItem(key, String(levelID))
+      console.log('Set level to ', levelID)
+    }
+  }
+
   getModel(): THREE.Group | null {
     return this.model
   }

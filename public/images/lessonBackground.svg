@@ -1,0 +1,26 @@
+<svg width="384" height="607" viewBox="0 0 384 607" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_51_24)">
+<rect x="4" y="2" width="375.376" height="597" rx="44" fill="white"/>
+<path d="M4 46C4 20.5949 24.5949 0 50 0H333.376C358.781 0 379.376 20.5949 379.376 46V144C379.376 144 341.036 149 315.179 152.5C289.321 156 254.102 165 189.459 165C157.184 165 113.582 154.742 75.3304 149.5C36.9668 144.242 4 144 4 144V46Z" fill="#559CFF" fill-opacity="0.5"/>
+<path d="M4 46C4 20.5949 24.5949 0 50 0H333.376C358.781 0 379.376 20.5949 379.376 46V144C379.376 144 341.036 149 315.179 152.5C289.321 156 254.102 165 189.459 165C157.184 165 113.582 154.742 75.3304 149.5C36.9668 144.242 4 144 4 144V46Z" fill="url(#pattern0_51_24)"/>
+</g>
+<defs>
+<filter id="filter0_d_51_24" x="0" y="0" width="383.376" height="607" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_51_24"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_51_24" result="shape"/>
+</filter>
+<pattern id="pattern0_51_24" patternUnits="userSpaceOnUse" patternTransform="matrix(85 0 0 48 -1.98026 -4.97052)" preserveAspectRatio="none" viewBox="-5.98026 -4.97052 85 48" width="1" height="1">
+<use xlink:href="#pattern0_51_24_inner" transform="translate(-85 -48)"/>
+<use xlink:href="#pattern0_51_24_inner" transform="translate(0 -48)"/>
+<use xlink:href="#pattern0_51_24_inner" transform="translate(-85 0)"/>
+<g id="pattern0_51_24_inner">
+<path d="M0 48C1.73713 45.7048 7.06143 38.1577 17.9955 36.3871C25.963 35.0969 34.3686 38.2606 44.4144 29.4194C54.4603 20.5781 47.0462 17.1682 55.9009 9.29032C65.473 0.774194 78.491 7.35484 85 0" fill="none" stroke-width="15" stroke="#F6F6F6" stroke-opacity="0.8"/>
+</g>
+</pattern></defs>
+</svg>

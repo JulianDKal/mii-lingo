@@ -1,6 +1,7 @@
 <template>
   <img class="screen-transition-img" src="/public/images/transition.png" alt="" aria-hidden="true" />
   <div ref="canvasContainer" class="scene-container"></div>
+  <LessonPanel v-if="showButtons" jsonPath="/data/aaron.json"></LessonPanel>
 
   <div v-if="showButtons" class="action-buttons">
     <button class="go-back-button" @click="goBackZoomOut"></button>
@@ -20,6 +21,7 @@ import { CameraTween } from '../CameraTween';
 import { useRouter } from 'vue-router'
 import { appState } from '../state.ts'
 import { ParticleEmitter } from '../ParticleEmitter';
+import LessonPanel from './LessonPanel.vue';
 
 const router = useRouter()
 
@@ -337,20 +339,6 @@ onUnmounted(() => {
   gap: 30px;
   z-index: 20;
 }
-
-/* .action-buttons button {
-  background: url('/public/images/speechBubble_yellow.svg') center / 100% 100% no-repeat;
-  border: none;
-  padding: 1rem 1.5rem;
-  cursor: pointer;
-  color: #222;
-  font: inherit;
-  font-weight: 600;
-  font-size: 40px;
-  width: 70vw;
-  min-height: 40vh;
-  transition: filter 0.15s ease;
-} */
 
 .go-back-button {
   background: url('/public/images/goBackButton.png') center / 100% 100% no-repeat;

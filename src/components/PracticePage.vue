@@ -136,6 +136,7 @@
         if (lesson.value.lessonCompleted) {
             lessonFinished.value = true
             speechBubbleVisible.value = false;
+            char.storeProgress(lesson.value.lessonNumber)
             char?.playAnimation('winAnimation', false)
             emitter.shoot('/textures/star_particle_white.png', 6, new THREE.Vector3(0, 1, -0.5), 1.0, 0.25, 0.5)
             return
