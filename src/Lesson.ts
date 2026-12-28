@@ -19,6 +19,7 @@ export class Lesson {
     sequenceType: string = '' 
     lessonCompleted: boolean = false;
     currentExercise: number = 0
+    lessonNumber = 0;
 
     constructor() {
         
@@ -28,6 +29,8 @@ export class Lesson {
         const response = await fetch(fileUrl)
         const characterObject = await response.json()
         const foundLesson = characterObject.Lessons[lessonNum]
+
+        this.lessonNumber = foundLesson.lessonNumber;
 
         if (!foundLesson) {
         throw new Error(`Lesson ${lessonNum} not found`)

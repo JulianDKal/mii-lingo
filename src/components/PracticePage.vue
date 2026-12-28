@@ -136,7 +136,7 @@
         if (lesson.value.lessonCompleted) {
             lessonFinished.value = true
             speechBubbleVisible.value = false;
-            char.storeProgress(lesson.value.lessonNumber)
+            char.storeProgress(lesson.value.lessonNumber + 1)
             char?.playAnimation('winAnimation', false)
             emitter.shoot('/textures/star_particle_white.png', 6, new THREE.Vector3(0, 1, -0.5), 1.0, 0.25, 0.5)
             return
@@ -275,7 +275,9 @@
             // await char.ready()
 
             lesson.value = new Lesson()
-            await lesson.value.getLesson(char.dialoguePath, 0)
+            await lesson.value.getLesson(char.dialoguePath, appState.selectedLesson - 1)
+            //Reset the selectedLesson so that when we go back to the ThreeScene no lesson is selected
+            appState.selectedLesson = -1; 
 
             animateThreePanel()
         } catch (err) {

@@ -17,7 +17,7 @@ export class Character {
 
   constructor(name: string, level: number, posXZ: THREE.Vector2, modelPath: string, scene: THREE.Scene) {
     this.name = name
-    this.level = level
+    this.level = this.getLevel()
     this.position = posXZ
     this.modelPath = modelPath
     this.dialoguePath = `/data/${this.name}.json`;
@@ -72,7 +72,7 @@ export class Character {
               }
             })
           }
-          console.log(Object.keys(this.actions))
+          // console.log(Object.keys(this.actions))
 
           resolve(model)
         },
@@ -123,6 +123,24 @@ export class Character {
     if (this.mixer) this.mixer.update(delta)
   }
 
+  getLevel(): number {
+    const key = this.name
+    const stored = localStorage.getItem(key)
+
+    if (stored === null) {
+      localStorage.setItem(key, '1')
+      return 1
+    }
+
+    const level = parseInt(stored, 10)
+    if (Number.isNaN(level)) {
+      localStorage.setItem(key, '1')
+      return 1
+    }
+
+    return level
+}
+
 
   storeProgress(levelID: number): void {
     const key = this.name
@@ -135,6 +153,7 @@ export class Character {
     }
 
     const storedLevel = parseInt(stored, 10)
+    console.log("Stored level is: ", storedLevel, " Setting it to: ", levelID)
     if (Number.isNaN(storedLevel)) {
       localStorage.setItem(key, '1')
       return

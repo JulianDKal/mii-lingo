@@ -11,7 +11,8 @@
             v-for="lesson in lessons"
             :key="lesson.lessonNumber"
             :lessonName="lesson.title"
-            :completed="false"
+            :lessonKey="lesson.lessonNumber"
+            @on-lesson-selected="$emit('onLessonSelected', $event)"
             />
         </div>
         </div>
@@ -29,13 +30,17 @@ const props = defineProps({
 const lessons = ref([])
 const characterName = ref('')
 
+const emit = defineEmits(['onLessonSelected'])
+
 async function load() {
     try {
+        console.log(props.jsonPath)
         const res = await fetch(props.jsonPath)
         const data = await res.json()
         lessons.value = data.Lessons ?? []
         // Use whatever field holds the name; fall back to the filename
         characterName.value = data.name ?? props.jsonPath.split('/').pop()?.replace('.json', '') ?? ''
+
     } catch (err) {
         console.error('LeftPanel failed to load', props.jsonPath, err)
     }

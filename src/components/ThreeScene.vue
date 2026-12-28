@@ -1,11 +1,17 @@
 <template>
   <img class="screen-transition-img" src="/public/images/transition.png" alt="" aria-hidden="true" />
   <div ref="canvasContainer" class="scene-container"></div>
-  <LessonPanel v-if="showButtons" jsonPath="/data/aaron.json"></LessonPanel>
+  <LessonPanel v-if="showButtons" :jsonPath="charDialoguePath" @on-lesson-selected="onLessonSelected"></LessonPanel>
 
   <div v-if="showButtons" class="action-buttons">
     <button class="go-back-button" @click="goBackZoomOut"></button>
-    <button class="start-button" @click="startPractice"></button>
+    <button
+      class="start-button"
+      :disabled="!hasSelectedLesson"
+      :class="{ 'start-button--disabled': !hasSelectedLesson }"
+      @click="startPractice">
+  <!-- <img :src="enterIcon" class="enter-icon" /> -->
+    </button>
   </div>
 </template>
 
@@ -22,6 +28,14 @@ import { useRouter } from 'vue-router'
 import { appState } from '../state.ts'
 import { ParticleEmitter } from '../ParticleEmitter';
 import LessonPanel from './LessonPanel.vue';
+
+const hasSelectedLesson = ref(false)
+
+function onLessonSelected(lessonKey) {
+  hasSelectedLesson.value = true
+  appState.selectedLesson = lessonKey
+  console.log("Selected the lesson ", appState.selectedLesson)
+}
 
 const router = useRouter()
 
@@ -41,6 +55,7 @@ let mixer = null
 const clock = new THREE.Timer()
 
 const viewHeight = 10                       // world units visible vertically
+let charDialoguePath = ref('/data/aaron.json')
 
 function initScene() {
   scene = new THREE.Scene()
@@ -181,6 +196,7 @@ function initScene() {
             //If there is userdata on the object, we check if its one of the characternames and can stop if we found it
             if(name === 'aaron' || name === 'julian' || name === 'nico' || name === 'till' || name === 'flo'){
               miiName = name
+              charDialoguePath.value = `/data/${miiName}.json`
               break;
             }
           }
@@ -360,6 +376,12 @@ onUnmounted(() => {
   width: 28vw;
   height: 20vh;
   transition: transform 0.15s ease;
+}
+
+.start-button--disabled {
+  filter: grayscale(1) opacity(0.4);
+  cursor: not-allowed;
+  pointer-events: none;   /* belt and suspenders: also blocks click */
 }
 
 .action-buttons button:hover {
