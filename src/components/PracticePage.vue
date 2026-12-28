@@ -4,7 +4,10 @@
         <button class="home-button" @click="goHome">
             <img :src="homeIcon" class="home-icon"/>
         </button>
-        <button class="enter-button" @click="showCurrentExercise">
+        <button class="enter-button" 
+        :disabled="!hasSelectedAnswer"
+        :class="{ 'enter-button--disabled': !hasSelectedAnswer }"
+        @click="showCurrentExercise">
             <img :src="enterIcon" class="enter-icon" />
         </button>
 
@@ -111,6 +114,7 @@
     const lessonType = ref('vocabulary') // possible types: vocabulary, sentence
 
     const threeContainer = ref(null)
+    const hasSelectedAnswer = ref(true)
 
     let threeRenderer, threeScene, threeCamera, emitter
     let char = null
@@ -132,17 +136,20 @@
     }
 
     function showCurrentExercise() {
+        hasSelectedAnswer.value = true;
         const ex = lesson.value.next()
         if (lesson.value.lessonCompleted) {
+            hasSelectedAnswer.value = false; //This prevents the user from clicking on the enter button and trigerring this again
             lessonFinished.value = true
             speechBubbleVisible.value = false;
             char.storeProgress(lesson.value.lessonNumber + 1)
             char?.playAnimation('winAnimation', false)
-            emitter.shoot('/textures/star_particle_white.png', 6, new THREE.Vector3(0, 1, -0.5), 1.0, 0.25, 0.5)
+            emitter.shoot('/textures/star_particle_white.png', 6, new THREE.Vector3(0, 1, -0.5), 1.0, 0.25, 0.9)
             return
         }
 
         if (ex.type === 'multipleChoice') {
+            hasSelectedAnswer.value = false
             lessonType.value = 'sentence'
             headingText.value = ex.sentence
             answerBubble1.value = ex.options[0] ?? ''
@@ -183,6 +190,8 @@
             buttonFeedback.value = { index, type: 'wrong' }
             correctAnswer.value = ex.correctOption   // reveal the right answer
         }
+
+        hasSelectedAnswer.value = true;
     }
 
     function initThreePanel() {
@@ -258,6 +267,7 @@
 
     const onKeyDown = (event) => {
         if (event.key === 'Enter' && !event.repeat) {
+            if(!hasSelectedAnswer.value) return;
             event.preventDefault()
             showCurrentExercise()
         }
@@ -355,6 +365,12 @@
         filter: drop-shadow(0px 4px #00000040);
     }
 
+    .enter-button--disabled {
+        filter: grayscale(1) opacity(0.4);
+        cursor: not-allowed;
+        pointer-events: none;
+    }
+
     .enter-icon {
         width: 50px;
         height: 50px;
@@ -408,7 +424,8 @@
         color: #222;
         font: inherit;
         margin-bottom: 50px;
-        font-size: 30px;
+        font-size: 33px;
+        font-weight: 600;
         width: 70%;
         min-height: 15%;
         transition: background-color 0.15s ease, filter 0.15s ease;
@@ -429,16 +446,10 @@
     }
 
     .answer-correct {
-        background-color: #4caf50;
-        background-image: none;
-        color: white;
+        background-image: url('/images/speechBubbleGreen.svg');
     }
-
     .answer-wrong {
-        background-color: #e53935;
-        background-image: none;
-        color: white;
-        animation: shake 0.35s ease-in-out;
+        background-image: url('/images/speechBubbleRed.svg');
     }
 
     .answer-highlight {

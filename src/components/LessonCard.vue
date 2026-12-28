@@ -1,7 +1,11 @@
 <template>
     <div
         class="lesson-card"
-        :class="{ 'lesson-card--selected': isSelected }"
+        :class="{ 
+            'lesson-card--selected': isSelected,
+            'lesson-card--unreachable': isUnreachable
+        }"
+        
         @click="selectLesson"
     >
         <span class="lesson-card__name">{{ lessonName }}</span>
@@ -28,6 +32,11 @@ const emit = defineEmits(['onLessonSelected'])
 const isCompleted = computed(() => {
   const level = appState.currentCharacter?.level ?? 0
   return props.lessonKey + 1 <= level
+})
+
+const isUnreachable = computed(() => {
+  const level = appState.currentCharacter?.level ?? 0
+  return props.lessonKey > level
 })
 
 const isSelected = computed(() => appState.selectedLesson === props.lessonKey)
@@ -82,5 +91,15 @@ function selectLesson() {
 
 .lesson-card__check--done {
     filter: none;
+}
+
+.lesson-card--unreachable {
+  filter: grayscale(1) opacity(0.4);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.lesson-card--unreachable:hover {
+  transform: none;
 }
 </style>

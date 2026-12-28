@@ -268,6 +268,7 @@ function animate() {
 }
 
 function goBackZoomOut() {
+    appState.selectedLesson = -1;
     const target = new THREE.Vector3();
     showButtons.value = false 
     camTween.slerpTargetPos(target, 1.4, controls2)
@@ -381,7 +382,7 @@ onUnmounted(() => {
 .start-button--disabled {
   filter: grayscale(1) opacity(0.4);
   cursor: not-allowed;
-  pointer-events: none;   /* belt and suspenders: also blocks click */
+  pointer-events: none;
 }
 
 .action-buttons button:hover {
