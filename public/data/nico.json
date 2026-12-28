@@ -32,7 +32,7 @@
             "Der Spieler ist rund."
           ],
           "correctOption": 1,
-          "characterSentence": "Was könnte dieser Satz bedeuten?"
+          "characterSentence": "Das muss man wissen, wenn man in der 1. Herren spielt"
         },
         {
           "type": "multipleChoice",
@@ -54,7 +54,7 @@
             "Die Mannschaft läuft schnell."
           ],
           "correctOption": 1,
-          "characterSentence": "Hm, der ist nicht so einfach."
+          "characterSentence": "Das könnte ich auch auf dem Schlagzeug spielen"
         },
         {
           "type": "multipleChoice",

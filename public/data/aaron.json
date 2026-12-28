@@ -32,7 +32,7 @@
             "Die Seite ist interessant."
           ],
           "correctOption": 1,
-          "characterSentence": "Was könnte dieser Satz bedeuten?"
+          "characterSentence": "Das war ein Klassiker in Malaga"
         },
         {
           "type": "multipleChoice",
@@ -65,7 +65,7 @@
             "Die Seite ist für das Buch."
           ],
           "correctOption": 0,
-          "characterSentence": "Hm, der ist nicht so einfach."
+          "characterSentence": "Den benutze ich in Tübingen andauernd"
         },
         {
           "type": "multipleChoice",
@@ -134,7 +134,7 @@
             "Du liest mit dem Bleistift."
           ],
           "correctOption": 0,
-          "characterSentence": "Was könnte dieser Satz bedeuten?"
+          "characterSentence": "Mit dem hatte ich am Anfang auch Probleme"
         },
         {
           "type": "multipleChoice",

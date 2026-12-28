@@ -32,7 +32,7 @@
             "Die Tastatur ist groß."
           ],
           "correctOption": 1,
-          "characterSentence": "Was könnte dieser Satz bedeuten?"
+          "characterSentence": "这个有点儿难，对不对"
         },
         {
           "type": "multipleChoice",
@@ -65,7 +65,7 @@
             "Der Computer ist neu und langsam."
           ],
           "correctOption": 0,
-          "characterSentence": "Hm, der ist nicht so einfach."
+          "characterSentence": "哦哦，你太厉害阿！"
         },
         {
           "type": "multipleChoice",
@@ -145,7 +145,7 @@
             "Das Handy ist neu."
           ],
           "correctOption": 1,
-          "characterSentence": "Was könnte dieser Satz bedeuten?"
+          "characterSentence": "这个也非常重要"
         },
         {
           "type": "multipleChoice",
