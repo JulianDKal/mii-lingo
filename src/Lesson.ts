@@ -20,6 +20,7 @@ export class Lesson {
     lessonCompleted: boolean = false;
     currentExercise: number = 0
     lessonNumber = 0;
+    intro: string = ''
 
     constructor() {
         
@@ -31,6 +32,7 @@ export class Lesson {
         const foundLesson = characterObject.Lessons[lessonNum]
 
         this.lessonNumber = foundLesson.lessonNumber;
+        this.intro = foundLesson.intro;
 
         if (!foundLesson) {
         throw new Error(`Lesson ${lessonNum} not found`)

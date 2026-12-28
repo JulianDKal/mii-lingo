@@ -2,6 +2,7 @@
   "Lessons": [
     {
       "lessonNumber": 1,
+      "intro": "So min jung, dit sind die Vokabeln von heute. Viel Spass",
       "title": "Die Natur",
       "vocabulary": [
         { "spanish": "la naturaleza", "german": "die Natur" },
@@ -114,6 +115,7 @@
     },
     {
       "lessonNumber": 2,
+      "intro": "In Tharandt benutzen grad alle diese Vokabeln",
       "title": "Die Tiere",
       "vocabulary": [
         { "spanish": "el animal", "german": "das Tier" },
@@ -237,6 +239,7 @@
     },
     {
       "lessonNumber": 3,
+      "intro": "So min jung, dit sind die Vokabeln von heute. Viel Spass",
       "title": "Der Wald",
       "vocabulary": [
         { "spanish": "el bosque", "german": "der Wald" },
@@ -360,6 +363,7 @@
     },
     {
       "lessonNumber": 4,
+      "intro": "So min jung, dit sind die Vokabeln von heute. Viel Spass",
       "title": "Der Himmel",
       "vocabulary": [
         { "spanish": "el cielo", "german": "der Himmel" },
@@ -483,6 +487,7 @@
     },
     {
       "lessonNumber": 5,
+      "intro": "So min jung, dit sind die Vokabeln von heute. Viel Spass",
       "title": "Das Wetter",
       "vocabulary": [
         { "spanish": "el tiempo", "german": "das Wetter" },

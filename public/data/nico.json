@@ -2,6 +2,7 @@
   "Lessons": [
     {
       "lessonNumber": 1,
+      "intro": "Boah, stell dir mal die Vokabeln mit nem Joint vor.",
       "title": "Ich spiele Fußball",
       "vocabulary": [
         { "spanish": "jugar", "german": "spielen" },
@@ -125,6 +126,7 @@
     },
     {
       "lessonNumber": 2,
+      "intro": "Mach bitte ein bisschen schneller, ich hab nämlich morgen Spiel",
       "title": "Das Team und das Tor",
       "vocabulary": [
         { "spanish": "el equipo", "german": "die Mannschaft" },
@@ -248,6 +250,7 @@
     },
     {
       "lessonNumber": 3,
+      "intro": "Boah, stell dir mal die Vokabeln mit nem Joint vor.",
       "title": "Das Spielfeld",
       "vocabulary": [
         { "spanish": "el campo", "german": "der Platz" },
@@ -371,6 +374,7 @@
     },
     {
       "lessonNumber": 4,
+      "intro": "Boah, stell dir mal die Vokabeln mit nem Joint vor.",
       "title": "Schnell und gut",
       "vocabulary": [
         { "spanish": "bien", "german": "gut" },
@@ -494,6 +498,7 @@
     },
     {
       "lessonNumber": 5,
+      "intro": "Boah, stell dir mal die Vokabeln mit nem Joint vor.",
       "title": "Das große Spiel",
       "vocabulary": [
         { "spanish": "el estadio", "german": "das Stadion" },

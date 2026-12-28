@@ -308,11 +308,11 @@ onMounted(async () => {
   animate();
   window.addEventListener('resize', onWindowResize);
 
-  aaron = new Character("aaron", 0, new THREE.Vector2(0, 0),'/animations/aaron_mii_new.glb', scene)
+  aaron = new Character("aaron", 0, new THREE.Vector2(0.5, -0.5),'/animations/aaron_mii_new.glb', scene)
   julian = new Character("julian", 0, new THREE.Vector2(3, 4),'/animations/julian_mii_new.glb', scene)
-  nico = new Character("nico", 0, new THREE.Vector2(-1, -2),'/animations/nico_mii.glb', scene)
-  till = new Character("till", 0, new THREE.Vector2(2.5, -1),'/animations/till_mii.glb', scene)
-  flo = new Character("flo", 0, new THREE.Vector2(-4.5, 2),'/animations/flo_mii.glb', scene)
+  nico = new Character("nico", 0, new THREE.Vector2(-1.8, -3),'/animations/nico_mii.glb', scene)
+  till = new Character("till", 0, new THREE.Vector2(4, -1),'/animations/till_mii.glb', scene)
+  flo = new Character("flo", 0, new THREE.Vector2(-3.5, 1),'/animations/flo_mii.glb', scene)
   
 
   await flo.ready

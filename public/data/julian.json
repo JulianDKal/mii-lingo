@@ -2,6 +2,7 @@
   "Lessons": [
     {
       "lessonNumber": 1,
+      "intro": "我去 这些词汇真有用阿！",
       "title": "Der Computer",
       "vocabulary": [
         { "spanish": "el ordenador", "german": "der Computer" },
@@ -114,6 +115,7 @@
     },
     {
       "lessonNumber": 2,
+      "intro": "Damit kannst du das nächste Mal Vincenzo beeindrucken",
       "title": "Das Gerät",
       "vocabulary": [
         { "spanish": "el aparato", "german": "das Gerät" },
@@ -237,6 +239,7 @@
     },
     {
       "lessonNumber": 3,
+      "intro": "我去 这些词汇真有用阿！",
       "title": "Das Internet",
       "vocabulary": [
         { "spanish": "internet", "german": "das Internet" },
@@ -360,6 +363,7 @@
     },
     {
       "lessonNumber": 4,
+      "intro": "我去 这些词汇真有用阿！",
       "title": "Der Bildschirm und die Tastatur",
       "vocabulary": [
         { "spanish": "el ratón", "german": "die Maus" },
@@ -483,6 +487,7 @@
     },
     {
       "lessonNumber": 5,
+      "intro": "我去 这些词汇真有用阿！",
       "title": "Die Technik im Alltag",
       "vocabulary": [
         { "spanish": "el programa", "german": "das Programm" },

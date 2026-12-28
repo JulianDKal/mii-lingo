@@ -194,7 +194,7 @@
         hasSelectedAnswer.value = true;
     }
 
-    function initThreePanel() {
+    async function initThreePanel() {
         const container = threeContainer.value
         if (!container) return
 
@@ -229,12 +229,11 @@
                 appState.currentCharacter.modelPath,
                 threeScene
             )
-            char.ready.then(() => {
-                if (char.model) {
-                    char.model.position.y -= 1.4
-                    char.model.rotateY(THREE.MathUtils.degToRad(45))
-                }
-            })
+            await char.ready
+            if (char.model) {
+                char.model.position.y -= 1.4
+                char.model.rotateY(THREE.MathUtils.degToRad(45))
+            }
         }
 
         const sphere = new THREE.Mesh(
@@ -281,13 +280,22 @@
 
             showVocabulary()
 
-            initThreePanel()
+            await initThreePanel()
             // await char.ready()
 
             lesson.value = new Lesson()
             await lesson.value.getLesson(char.dialoguePath, appState.selectedLesson - 1)
             //Reset the selectedLesson so that when we go back to the ThreeScene no lesson is selected
             appState.selectedLesson = -1; 
+
+            const introText = lesson.value.intro ?? ''
+            if (introText) {
+                char?.playAnimation('waveAnimation', false)
+                characterSpeech.value = introText
+                speechBubbleVisible.value = true
+            } else {
+                speechBubbleVisible.value = false
+            }
 
             animateThreePanel()
         } catch (err) {

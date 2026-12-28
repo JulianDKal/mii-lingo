@@ -2,6 +2,7 @@
   "Lessons": [
     {
       "lessonNumber": 1,
+      "intro": "Wenn du alles richtig hast, geb ich dir nächstes mal in der Trommel einen aus.",
       "title": "Die Musik",
       "vocabulary": [
         { "spanish": "la música", "german": "die Musik" },
@@ -114,6 +115,7 @@
     },
     {
       "lessonNumber": 2,
+      "intro": "Ich hoffe beim nächsten Konzert hast du das alles drauf",
       "title": "Das Instrument",
       "vocabulary": [
         { "spanish": "el instrumento", "german": "das Instrument" },
@@ -237,6 +239,7 @@
     },
     {
       "lessonNumber": 3,
+      "intro": "Wenn du alles richtig hast, geb ich dir nächstes mal in der Trommel einen aus.",
       "title": "Die Band",
       "vocabulary": [
         { "spanish": "la banda", "german": "die Band" },
@@ -360,6 +363,7 @@
     },
     {
       "lessonNumber": 4,
+      "intro": "Wenn du alles richtig hast, geb ich dir nächstes mal in der Trommel einen aus.",
       "title": "Das Konzert",
       "vocabulary": [
         { "spanish": "el concierto", "german": "das Konzert" },
@@ -483,6 +487,7 @@
     },
     {
       "lessonNumber": 5,
+      "intro": "Wenn du alles richtig hast, geb ich dir nächstes mal in der Trommel einen aus.",
       "title": "Musik hören",
       "vocabulary": [
         { "spanish": "los auriculares", "german": "die Kopfhörer" },

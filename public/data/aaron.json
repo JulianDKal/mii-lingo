@@ -2,6 +2,7 @@
   "Lessons": [
     {
       "lessonNumber": 1,
+      "intro": "Über diese Vokabeln habe ich letztens auch mit meiner Mutter gesprochen",
       "title": "Das Buch",
       "vocabulary": [
         { "spanish": "el libro", "german": "das Buch" },
@@ -103,6 +104,7 @@
     },
     {
       "lessonNumber": 2,
+      "intro": "Diese Vokabeln sind von meiner Oma Bella",
       "title": "Schreiben",
       "vocabulary": [
         { "spanish": "escribir", "german": "schreiben" },
@@ -215,6 +217,7 @@
     },
     {
       "lessonNumber": 3,
+      "intro": "Über diese Vokabeln habe ich letztens auch mit meiner Mutter gesprochen",
       "title": "Die Kunst",
       "vocabulary": [
         { "spanish": "el arte", "german": "die Kunst" },
@@ -338,6 +341,7 @@
     },
     {
       "lessonNumber": 4,
+      "intro": "Über diese Vokabeln habe ich letztens auch mit meiner Mutter gesprochen",
       "title": "Buch und Kunst",
       "vocabulary": [
         { "spanish": "la historia", "german": "die Geschichte" },
@@ -461,6 +465,7 @@
     },
     {
       "lessonNumber": 5,
+      "intro": "Über diese Vokabeln habe ich letztens auch mit meiner Mutter gesprochen",
       "title": "Im Atelier",
       "vocabulary": [
         { "spanish": "el pincel", "german": "der Pinsel" },
